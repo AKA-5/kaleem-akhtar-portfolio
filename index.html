@@ -1,1297 +1,1959 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Muhammad Kaleem Akhtar | Software Developer & Product Manager</title>
-<meta name="description" content="Portfolio of Muhammad Kaleem Akhtar, Computer Science student at FAST NUCES Islamabad. Building AI-integrated applications and product-driven software.">
-<link rel="canonical" href="https://aka-5.github.io/kaleem-portfolio/">
-<meta property="og:title" content="Muhammad Kaleem Akhtar | Software Developer & Product Manager">
-<meta property="og:description" content="CS student at FAST NUCES shipping AI-integrated apps, Android, and full-stack web. Interested in product management and software engineering.">
-<meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
-<style>
-:root {
-  --bg: #faf8f5;
-  --bg-card: #ffffff;
-  --bg-subtle: #f4f0ea;
-  --bg-hover: #ede9e1;
-  --ink-900: #1c1a17;
-  --ink-700: #3d3a34;
-  --ink-500: #6b6760;
-  --ink-300: #a09b93;
-  --accent: #8a6a3e;
-  --accent-light: #f0e8da;
-  --accent-mid: #c4a06a;
-  --line: #e4dfd6;
-  --line-strong: #c8c2b8;
-  --radius-sm: 8px;
-  --radius-md: 12px;
-  --radius-lg: 16px;
-  --shadow: 0 1px 3px rgba(28,26,23,0.08), 0 1px 2px rgba(28,26,23,0.04);
-  --shadow-md: 0 4px 12px rgba(28,26,23,0.10), 0 1px 3px rgba(28,26,23,0.06);
-}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Kaleem Akhtar | Software Developer & Product Manager</title>
+  <meta name="description"
+    content="Portfolio of Muhammad Kaleem Akhtar, Computer Science student at FAST NUCES Islamabad. Building AI-integrated applications and product-driven software.">
+  <link rel="canonical" href="https://aka-5.github.io/kaleem-portfolio/">
+  <meta property="og:title" content="Muhammad Kaleem Akhtar | Software Developer & Product Manager">
+  <meta property="og:description"
+    content="CS student at FAST NUCES shipping AI-integrated apps, Android, and full-stack web. Interested in product management and software engineering.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --bg-card: #ffffff;
+      --bg-subtle: #f4f0ea;
+      --bg-hover: #ede9e1;
+      --ink-900: #1c1a17;
+      --ink-700: #3d3a34;
+      --ink-500: #6b6760;
+      --ink-300: #a09b93;
+      --accent: #8a6a3e;
+      --accent-light: #f0e8da;
+      --accent-mid: #c4a06a;
+      --line: #e4dfd6;
+      --line-strong: #c8c2b8;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --shadow: 0 1px 3px rgba(28, 26, 23, 0.08), 0 1px 2px rgba(28, 26, 23, 0.04);
+      --shadow-md: 0 4px 12px rgba(28, 26, 23, 0.10), 0 1px 3px rgba(28, 26, 23, 0.06);
+    }
 
-* { margin: 0; padding: 0; box-sizing: border-box; }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+    }
 
-body {
-  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
-  background: var(--bg);
-  color: var(--ink-700);
-  line-height: 1.65;
-  font-size: 15px;
-}
+    body {
+      font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink-700);
+      line-height: 1.65;
+      font-size: 15px;
+    }
 
-h1, h2, h3, h4 {
-  font-family: "Lora", Georgia, serif;
-  color: var(--ink-900);
-  line-height: 1.25;
-}
+    h1,
+    h2,
+    h3,
+    h4 {
+      font-family: "Lora", Georgia, serif;
+      color: var(--ink-900);
+      line-height: 1.25;
+    }
 
-a { color: inherit; text-decoration: none; }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-.container { width: min(1100px, 92vw); margin-inline: auto; }
+    .container {
+      width: min(1100px, 92vw);
+      margin-inline: auto;
+    }
 
-.skip-link {
-  position: absolute; top: -60px; left: 1rem;
-  background: var(--accent); color: #fff;
-  padding: 0.5rem 1rem; border-radius: var(--radius-sm);
-  font-size: 14px; z-index: 9999; transition: top 0.2s;
-}
-.skip-link:focus { top: 0.75rem; }
+    .skip-link {
+      position: absolute;
+      top: -60px;
+      left: 1rem;
+      background: var(--accent);
+      color: #fff;
+      padding: 0.5rem 1rem;
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      z-index: 9999;
+      transition: top 0.2s;
+    }
 
-nav {
-  position: sticky; top: 0; z-index: 1000;
-  background: rgba(250,248,245,0.92);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--line);
-}
-.nav-inner {
-  display: flex; align-items: center; justify-content: space-between;
-  min-height: 64px; gap: 1rem;
-}
-.nav-brand {
-  font-family: "Lora", serif;
-  font-weight: 600;
-  font-size: 1.05rem;
-  color: var(--ink-900);
-  letter-spacing: -0.01em;
-}
-.nav-links {
-  list-style: none;
-  display: flex; gap: 0.15rem; align-items: center;
-}
-.nav-links a {
-  font-size: 13.5px;
-  font-weight: 500;
-  color: var(--ink-500);
-  padding: 0.4rem 0.65rem;
-  border-radius: var(--radius-sm);
-  transition: color 0.18s, background 0.18s;
-}
-.nav-links a:hover, .nav-links a.active {
-  color: var(--accent);
-  background: var(--accent-light);
-}
-.hamburger {
-  display: none;
-  border: 1px solid var(--line-strong);
-  background: var(--bg-card);
-  width: 40px; height: 40px;
-  border-radius: var(--radius-sm);
-  color: var(--ink-700);
-  cursor: pointer;
-  align-items: center; justify-content: center;
-}
-.hamburger .material-symbols-outlined { font-size: 20px; }
+    .skip-link:focus {
+      top: 0.75rem;
+    }
 
-section { padding: 5rem 0; }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(250, 248, 245, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
 
-.section-label {
-  font-family: "Inter", sans-serif;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--accent);
-  margin-bottom: 0.5rem;
-}
-.section-title {
-  font-size: clamp(1.6rem, 1.2rem + 1.2vw, 2.2rem);
-  margin-bottom: 0.6rem;
-}
-.section-sub {
-  color: var(--ink-500);
-  font-size: 1rem;
-  max-width: 600px;
-  margin-bottom: 2.5rem;
-}
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 64px;
+      gap: 1rem;
+    }
 
-.btn {
-  display: inline-flex; align-items: center; gap: 6px;
-  font-family: "Inter", sans-serif;
-  font-weight: 500; font-size: 13.5px;
-  padding: 0.55rem 1.1rem;
-  border-radius: 999px;
-  border: 1px solid transparent;
-  cursor: pointer;
-  transition: all 0.18s ease;
-  text-decoration: none;
-}
-.btn .material-symbols-outlined { font-size: 16px; }
-.btn-primary {
-  background: var(--accent);
-  color: #fff;
-  border-color: var(--accent);
-}
-.btn-primary:hover { background: #7a5c33; border-color: #7a5c33; }
-.btn-outline {
-  background: transparent;
-  color: var(--accent);
-  border-color: var(--accent-mid);
-}
-.btn-outline:hover { background: var(--accent-light); }
-.btn-ghost {
-  background: var(--bg-subtle);
-  color: var(--ink-700);
-  border-color: var(--line);
-}
-.btn-ghost:hover { background: var(--bg-hover); }
+    .nav-brand {
+      font-family: "Lora", serif;
+      font-weight: 600;
+      font-size: 1.05rem;
+      color: var(--ink-900);
+      letter-spacing: -0.01em;
+    }
 
-.card {
-  background: var(--bg-card);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow);
-  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
-}
-.card:hover {
-  border-color: var(--accent-mid);
-  box-shadow: var(--shadow-md);
-  transform: translateY(-2px);
-}
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 0.15rem;
+      align-items: center;
+    }
 
-.chip {
-  display: inline-block;
-  font-size: 11.5px;
-  font-weight: 500;
-  padding: 0.22rem 0.6rem;
-  border-radius: 999px;
-  background: var(--bg-subtle);
-  border: 1px solid var(--line);
-  color: var(--ink-500);
-  white-space: nowrap;
-}
-.chip-accent {
-  background: var(--accent-light);
-  border-color: var(--accent-mid);
-  color: var(--accent);
-}
+    .nav-links a {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--ink-500);
+      padding: 0.4rem 0.65rem;
+      border-radius: var(--radius-sm);
+      transition: color 0.18s, background 0.18s;
+    }
 
-.tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 0.75rem; }
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--accent);
+      background: var(--accent-light);
+    }
 
-.reveal {
-  opacity: 0; transform: translateY(20px);
-  transition: opacity 0.6s ease, transform 0.6s ease;
-}
-.reveal.visible { opacity: 1; transform: translateY(0); }
-.reveal-delay-1 { transition-delay: 0.08s; }
-.reveal-delay-2 { transition-delay: 0.16s; }
-.reveal-delay-3 { transition-delay: 0.24s; }
+    .hamburger {
+      display: none;
+      border: 1px solid var(--line-strong);
+      background: var(--bg-card);
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      color: var(--ink-700);
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+    }
 
-#hero {
-  padding: 6rem 0 5rem;
-  border-bottom: 1px solid var(--line);
-}
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 3rem;
-  align-items: start;
-}
-.hero-eyebrow {
-  display: flex; align-items: center; gap: 8px;
-  margin-bottom: 1.25rem;
-}
-.status-dot {
-  width: 8px; height: 8px; border-radius: 50%;
-  background: #4caf7d;
-  box-shadow: 0 0 0 3px rgba(76,175,125,0.2);
-}
-.status-text { font-size: 13px; color: var(--ink-500); font-weight: 500; }
-.hero h1 {
-  font-size: clamp(2rem, 1.2rem + 2.5vw, 3.2rem);
-  margin-bottom: 1rem;
-  max-width: 700px;
-}
-.hero-sub {
-  font-size: 1.05rem;
-  color: var(--ink-500);
-  max-width: 540px;
-  margin-bottom: 2rem;
-  line-height: 1.7;
-}
-.hero-cta-row { display: flex; gap: 0.65rem; flex-wrap: wrap; margin-bottom: 2.5rem; }
-.hero-social { display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center; }
-.social-link {
-  display: inline-flex; align-items: center; gap: 5px;
-  font-size: 13px; font-weight: 500;
-  color: var(--ink-500);
-  padding: 0.35rem 0.7rem;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-sm);
-  background: var(--bg-card);
-  transition: all 0.18s;
-}
-.social-link:hover { color: var(--accent); border-color: var(--accent-mid); background: var(--accent-light); }
-.social-link .material-symbols-outlined { font-size: 15px; }
+    .hamburger .material-symbols-outlined {
+      font-size: 20px;
+    }
 
-.hero-side {
-  display: flex; flex-direction: column; gap: 0.75rem;
-  min-width: 220px;
-}
-.stat-card {
-  background: var(--bg-card);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-md);
-  padding: 1rem 1.1rem;
-  box-shadow: var(--shadow);
-}
-.stat-card .stat-num {
-  font-family: "Lora", serif;
-  font-size: 1.5rem;
-  font-weight: 600;
-  color: var(--accent);
-  display: block;
-}
-.stat-card .stat-label {
-  font-size: 12.5px;
-  color: var(--ink-300);
-  font-weight: 500;
-}
-.featured-badge {
-  background: var(--accent-light);
-  border: 1px solid var(--accent-mid);
-  border-radius: var(--radius-md);
-  padding: 0.75rem 1rem;
-  display: flex; gap: 8px; align-items: flex-start;
-}
-.featured-badge .material-symbols-outlined { font-size: 18px; color: var(--accent); flex-shrink: 0; margin-top: 1px; }
-.featured-badge-text { font-size: 12.5px; color: var(--accent); font-weight: 500; line-height: 1.45; }
+    section {
+      padding: 5rem 0;
+    }
 
-#about { background: var(--bg-subtle); }
-.about-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 3rem;
-  align-items: start;
-}
-.about-copy p { font-size: 1rem; color: var(--ink-500); line-height: 1.75; margin-bottom: 1rem; }
-.about-copy p:last-child { margin-bottom: 0; }
-.interests-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.75rem;
-}
-.interest-card {
-  padding: 1rem;
-  border-radius: var(--radius-md);
-  border: 1px solid var(--line);
-  background: var(--bg-card);
-}
-.interest-card .material-symbols-outlined { font-size: 22px; color: var(--accent); margin-bottom: 0.4rem; display: block; }
-.interest-card h4 { font-size: 13.5px; font-family: "Inter", sans-serif; font-weight: 600; color: var(--ink-900); margin-bottom: 0.25rem; }
-.interest-card p { font-size: 12.5px; color: var(--ink-500); line-height: 1.5; }
+    .section-label {
+      font-family: "Inter", sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
 
-#projects .filter-bar {
-  display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 2rem;
-}
-.filter-btn {
-  font-family: "Inter", sans-serif;
-  font-size: 13px; font-weight: 500;
-  padding: 0.4rem 0.9rem;
-  border-radius: 999px;
-  border: 1px solid var(--line);
-  background: var(--bg-card);
-  color: var(--ink-500);
-  cursor: pointer;
-  transition: all 0.18s;
-}
-.filter-btn:hover, .filter-btn.active {
-  background: var(--accent);
-  color: #fff;
-  border-color: var(--accent);
-}
+    .section-title {
+      font-size: clamp(1.6rem, 1.2rem + 1.2vw, 2.2rem);
+      margin-bottom: 0.6rem;
+    }
 
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-  gap: 1.25rem;
-}
-.project-card { padding: 1.4rem; display: flex; flex-direction: column; gap: 0; }
-.project-card[hidden] { display: none; }
-.project-header {
-  display: flex; justify-content: space-between;
-  align-items: flex-start; gap: 0.5rem;
-  margin-bottom: 0.5rem;
-}
-.project-title {
-  font-family: "Lora", serif;
-  font-size: 1.05rem;
-  font-weight: 600;
-  color: var(--ink-900);
-  line-height: 1.3;
-  flex: 1;
-}
-.project-links { display: flex; gap: 6px; flex-shrink: 0; }
-.project-link {
-  display: inline-flex; align-items: center; justify-content: center;
-  width: 30px; height: 30px;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-sm);
-  color: var(--ink-500);
-  background: var(--bg-subtle);
-  transition: all 0.18s;
-}
-.project-link:hover { color: var(--accent); border-color: var(--accent-mid); background: var(--accent-light); }
-.project-link .material-symbols-outlined { font-size: 15px; }
-.project-context { font-size: 12px; color: var(--accent); font-weight: 500; margin-bottom: 0.5rem; }
-.project-desc { font-size: 13.5px; color: var(--ink-500); line-height: 1.6; margin-bottom: 0.75rem; flex: 1; }
-.stream-badge {
-  display: inline-block;
-  font-size: 11px; font-weight: 600;
-  padding: 0.18rem 0.55rem;
-  border-radius: 999px;
-  margin-bottom: 0.5rem;
-}
-.stream-ai { background: #edf4ff; color: #1a5fb4; border: 1px solid #b6d1f5; }
-.stream-android { background: #e8f5e9; color: #2e7d32; border: 1px solid #a5d6a7; }
-.stream-web { background: #fff3e0; color: #e65100; border: 1px solid #ffcc80; }
-.stream-product { background: #f3e5f5; color: #6a1b9a; border: 1px solid #ce93d8; }
-.stream-systems { background: #fce4ec; color: #880e4f; border: 1px solid #f48fb1; }
+    .section-sub {
+      color: var(--ink-500);
+      font-size: 1rem;
+      max-width: 600px;
+      margin-bottom: 2.5rem;
+    }
 
-.experience-list { display: flex; flex-direction: column; gap: 1rem; }
-.exp-card { padding: 1.3rem 1.5rem; display: flex; gap: 1.1rem; align-items: flex-start; }
-.exp-icon {
-  width: 42px; height: 42px; border-radius: var(--radius-md);
-  background: var(--accent-light);
-  display: flex; align-items: center; justify-content: center;
-  flex-shrink: 0;
-  border: 1px solid var(--accent-mid);
-}
-.exp-icon .material-symbols-outlined { font-size: 20px; color: var(--accent); }
-.exp-body { flex: 1; }
-.exp-title-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem; flex-wrap: wrap; }
-.exp-title { font-size: 0.95rem; font-weight: 600; font-family: "Inter", sans-serif; color: var(--ink-900); }
-.exp-date { font-size: 12px; color: var(--ink-300); font-weight: 500; white-space: nowrap; }
-.exp-org { font-size: 13px; color: var(--accent); font-weight: 500; margin: 0.2rem 0 0.5rem; }
-.exp-bullets { list-style: none; display: flex; flex-direction: column; gap: 0.3rem; }
-.exp-bullets li {
-  font-size: 13px; color: var(--ink-500); line-height: 1.55;
-  padding-left: 1rem; position: relative;
-}
-.exp-bullets li::before {
-  content: ""; position: absolute; left: 0; top: 0.55em;
-  width: 4px; height: 4px; border-radius: 50%;
-  background: var(--accent-mid);
-}
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: "Inter", sans-serif;
+      font-weight: 500;
+      font-size: 13.5px;
+      padding: 0.55rem 1.1rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      text-decoration: none;
+    }
 
-.research-card { padding: 1.5rem; }
-.research-card h3 { font-size: 1.1rem; margin-bottom: 0.5rem; }
-.research-meta { font-size: 12.5px; color: var(--accent); font-weight: 500; margin-bottom: 0.75rem; }
-.research-body { font-size: 13.5px; color: var(--ink-500); line-height: 1.65; margin-bottom: 0.75rem; }
-.metric-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 0.75rem; }
-.metric-pill {
-  font-size: 11.5px; font-weight: 600;
-  padding: 0.2rem 0.6rem;
-  border-radius: 999px;
-  background: var(--accent-light);
-  border: 1px solid var(--accent-mid);
-  color: var(--accent);
-}
+    .btn .material-symbols-outlined {
+      font-size: 16px;
+    }
 
-.skills-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 1rem;
-}
-.skill-category { padding: 1.2rem; }
-.skill-category h4 {
-  font-size: 13px; font-family: "Inter", sans-serif;
-  font-weight: 600; color: var(--ink-900);
-  margin-bottom: 0.75rem;
-  display: flex; align-items: center; gap: 6px;
-}
-.skill-category h4 .material-symbols-outlined { font-size: 16px; color: var(--accent); }
-.skill-tags { display: flex; flex-wrap: wrap; gap: 5px; }
-.skill-tag {
-  font-size: 12px; font-weight: 500;
-  padding: 0.22rem 0.6rem;
-  border-radius: 999px;
-  background: var(--bg-subtle);
-  border: 1px solid var(--line);
-  color: var(--ink-600, var(--ink-500));
-}
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
 
-.edu-grid { display: grid; gap: 1rem; }
-.edu-card { padding: 1.3rem 1.5rem; }
-.edu-card h3 { font-size: 1rem; margin-bottom: 0.2rem; }
-.edu-meta { font-size: 13px; color: var(--accent); font-weight: 500; margin-bottom: 0.5rem; }
-.edu-detail { font-size: 13px; color: var(--ink-500); margin-bottom: 0.5rem; }
-.course-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 0.5rem; }
-.course-tag {
-  font-size: 11.5px;
-  padding: 0.2rem 0.55rem;
-  border-radius: var(--radius-sm);
-  background: var(--bg-subtle);
-  border: 1px solid var(--line);
-  color: var(--ink-500);
-}
+    .btn-primary:hover {
+      background: #7a5c33;
+      border-color: #7a5c33;
+    }
 
-.cert-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
-.cert-card { padding: 1.1rem 1.3rem; display: flex; gap: 0.75rem; align-items: flex-start; }
-.cert-card .material-symbols-outlined { font-size: 20px; color: var(--accent); flex-shrink: 0; margin-top: 2px; }
-.cert-card-body h4 { font-size: 13.5px; font-weight: 600; color: var(--ink-900); font-family: "Inter", sans-serif; }
-.cert-card-body p { font-size: 12.5px; color: var(--ink-500); margin-top: 0.2rem; }
-.cert-card-body a { color: var(--accent); text-decoration: underline; text-decoration-color: var(--accent-mid); text-underline-offset: 2px; }
-.cert-card-body a:hover { color: var(--ink-900); }
+    .btn-outline {
+      background: transparent;
+      color: var(--accent);
+      border-color: var(--accent-mid);
+    }
 
-#contact { background: var(--bg-subtle); }
-.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
-.contact-copy h2 { margin-bottom: 0.75rem; }
-.contact-copy p { font-size: 1rem; color: var(--ink-500); line-height: 1.75; margin-bottom: 1.5rem; }
-.contact-ways { display: flex; flex-direction: column; gap: 0.65rem; }
-.contact-way {
-  display: flex; align-items: center; gap: 10px;
-  padding: 0.85rem 1rem;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-md);
-  background: var(--bg-card);
-  color: var(--ink-700);
-  transition: all 0.18s;
-  font-size: 14px; font-weight: 500;
-}
-.contact-way:hover { border-color: var(--accent-mid); background: var(--accent-light); color: var(--accent); }
-.contact-way .material-symbols-outlined { font-size: 18px; color: var(--accent); }
-.contact-way-label { font-size: 12px; color: var(--ink-300); display: block; font-weight: 400; }
+    .btn-outline:hover {
+      background: var(--accent-light);
+    }
 
-footer {
-  border-top: 1px solid var(--line);
-  padding: 2rem 0;
-}
-.footer-inner {
-  display: flex; justify-content: space-between; align-items: center;
-  gap: 1rem; flex-wrap: wrap;
-}
-.footer-inner p { font-size: 13px; color: var(--ink-300); }
-.back-top {
-  display: inline-flex; align-items: center; gap: 5px;
-  font-size: 13px; color: var(--accent); font-weight: 500;
-  padding: 0.4rem 0.75rem;
-  border: 1px solid var(--accent-mid);
-  border-radius: 999px;
-  background: var(--accent-light);
-  cursor: pointer;
-  transition: all 0.18s;
-}
-.back-top:hover { background: var(--accent); color: #fff; }
-.back-top .material-symbols-outlined { font-size: 16px; }
+    .btn-ghost {
+      background: var(--bg-subtle);
+      color: var(--ink-700);
+      border-color: var(--line);
+    }
 
-@media (max-width: 900px) {
-  .hero-grid, .about-grid, .contact-grid { grid-template-columns: 1fr; }
-  .hero-side { flex-direction: row; flex-wrap: wrap; min-width: 0; }
-  .stat-card { flex: 1; min-width: 130px; }
-  .nav-links { display: none; }
-  .nav-links.open {
-    display: flex; flex-direction: column; align-items: stretch;
-    position: absolute; top: 64px; left: 0; right: 0;
-    background: rgba(250,248,245,0.98);
-    border-bottom: 1px solid var(--line);
-    padding: 0.75rem 1rem;
-    gap: 0.2rem;
-  }
-  .hamburger { display: flex; }
-}
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  .reveal { opacity: 1; transform: none; transition: none; }
-  * { transition: none !important; }
-}
-</style>
+    .btn-ghost:hover {
+      background: var(--bg-hover);
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+      transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+    }
+
+    .card:hover {
+      border-color: var(--accent-mid);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-2px);
+    }
+
+    .chip {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 500;
+      padding: 0.22rem 0.6rem;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--line);
+      color: var(--ink-500);
+      white-space: nowrap;
+    }
+
+    .chip-accent {
+      background: var(--accent-light);
+      border-color: var(--accent-mid);
+      color: var(--accent);
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 0.75rem;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 {
+      transition-delay: 0.08s;
+    }
+
+    .reveal-delay-2 {
+      transition-delay: 0.16s;
+    }
+
+    .reveal-delay-3 {
+      transition-delay: 0.24s;
+    }
+
+    #hero {
+      padding: 6rem 0 5rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 3rem;
+      align-items: start;
+    }
+
+    .hero-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 1.25rem;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #4caf7d;
+      box-shadow: 0 0 0 3px rgba(76, 175, 125, 0.2);
+    }
+
+    .status-text {
+      font-size: 13px;
+      color: var(--ink-500);
+      font-weight: 500;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 1.2rem + 2.5vw, 3.2rem);
+      margin-bottom: 1rem;
+      max-width: 700px;
+    }
+
+    .hero-sub {
+      font-size: 1.05rem;
+      color: var(--ink-500);
+      max-width: 540px;
+      margin-bottom: 2rem;
+      line-height: 1.7;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-social {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .social-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-500);
+      padding: 0.35rem 0.7rem;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      background: var(--bg-card);
+      transition: all 0.18s;
+    }
+
+    .social-link:hover {
+      color: var(--accent);
+      border-color: var(--accent-mid);
+      background: var(--accent-light);
+    }
+
+    .social-link .material-symbols-outlined {
+      font-size: 15px;
+    }
+
+    .profile-pic-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 0.5rem;
+    }
+
+    .profile-pic {
+      width: 200px;
+      height: auto;
+      border-radius: 50%;
+      object-fit: fill;
+      border: 4px solid var(--bg-card);
+      box-shadow: var(--shadow);
+      transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .profile-pic:hover {
+      transform: scale(1.05) rotate(1deg);
+      border-color: var(--accent-mid);
+      box-shadow: var(--shadow-md);
+    }
+
+    .hero-side {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      min-width: 220px;
+    }
+
+    .stat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.1rem;
+      box-shadow: var(--shadow);
+    }
+
+    .stat-card .stat-num {
+      font-family: "Lora", serif;
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--accent);
+      display: block;
+    }
+
+    .stat-card .stat-label {
+      font-size: 12.5px;
+      color: var(--ink-300);
+      font-weight: 500;
+    }
+
+    .featured-badge {
+      background: var(--accent-light);
+      border: 1px solid var(--accent-mid);
+      border-radius: var(--radius-md);
+      padding: 0.75rem 1rem;
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+
+    .featured-badge .material-symbols-outlined {
+      font-size: 18px;
+      color: var(--accent);
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .featured-badge-text {
+      font-size: 12.5px;
+      color: var(--accent);
+      font-weight: 500;
+      line-height: 1.45;
+    }
+
+    #about {
+      background: var(--bg-subtle);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: start;
+    }
+
+    .about-copy p {
+      font-size: 1rem;
+      color: var(--ink-500);
+      line-height: 1.75;
+      margin-bottom: 1rem;
+    }
+
+    .about-copy p:last-child {
+      margin-bottom: 0;
+    }
+
+    .interests-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+    }
+
+    .interest-card {
+      padding: 1rem;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--line);
+      background: var(--bg-card);
+    }
+
+    .interest-card .material-symbols-outlined {
+      font-size: 22px;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+      display: block;
+    }
+
+    .interest-card h4 {
+      font-size: 13.5px;
+      font-family: "Inter", sans-serif;
+      font-weight: 600;
+      color: var(--ink-900);
+      margin-bottom: 0.25rem;
+    }
+
+    .interest-card p {
+      font-size: 12.5px;
+      color: var(--ink-500);
+      line-height: 1.5;
+    }
+
+    #projects .filter-bar {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+
+    .filter-btn {
+      font-family: "Inter", sans-serif;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--bg-card);
+      color: var(--ink-500);
+      cursor: pointer;
+      transition: all 0.18s;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .project-card {
+      padding: 1.4rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .project-card[hidden] {
+      display: none;
+    }
+
+    .project-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .project-title {
+      font-family: "Lora", serif;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--ink-900);
+      line-height: 1.3;
+      flex: 1;
+    }
+
+    .project-links {
+      display: flex;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .project-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      color: var(--ink-500);
+      background: var(--bg-subtle);
+      transition: all 0.18s;
+    }
+
+    .project-link:hover {
+      color: var(--accent);
+      border-color: var(--accent-mid);
+      background: var(--accent-light);
+    }
+
+    .project-link .material-symbols-outlined {
+      font-size: 15px;
+    }
+
+    .project-context {
+      font-size: 12px;
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+    }
+
+    .project-desc {
+      font-size: 13.5px;
+      color: var(--ink-500);
+      line-height: 1.6;
+      margin-bottom: 0.75rem;
+      flex: 1;
+    }
+
+    .stream-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 0.18rem 0.55rem;
+      border-radius: 999px;
+      margin-bottom: 0.5rem;
+    }
+
+    .stream-ai {
+      background: #edf4ff;
+      color: #1a5fb4;
+      border: 1px solid #b6d1f5;
+    }
+
+    .stream-android {
+      background: #e8f5e9;
+      color: #2e7d32;
+      border: 1px solid #a5d6a7;
+    }
+
+    .stream-web {
+      background: #fff3e0;
+      color: #e65100;
+      border: 1px solid #ffcc80;
+    }
+
+    .stream-product {
+      background: #f3e5f5;
+      color: #6a1b9a;
+      border: 1px solid #ce93d8;
+    }
+
+    .stream-systems {
+      background: #fce4ec;
+      color: #880e4f;
+      border: 1px solid #f48fb1;
+    }
+
+    .experience-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .exp-card {
+      padding: 1.3rem 1.5rem;
+      display: flex;
+      gap: 1.1rem;
+      align-items: flex-start;
+    }
+
+    .exp-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius-md);
+      background: var(--accent-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      border: 1px solid var(--accent-mid);
+    }
+
+    .exp-icon .material-symbols-outlined {
+      font-size: 20px;
+      color: var(--accent);
+    }
+
+    .exp-body {
+      flex: 1;
+    }
+
+    .exp-title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .exp-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      font-family: "Inter", sans-serif;
+      color: var(--ink-900);
+    }
+
+    .exp-date {
+      font-size: 12px;
+      color: var(--ink-300);
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .exp-org {
+      font-size: 13px;
+      color: var(--accent);
+      font-weight: 500;
+      margin: 0.2rem 0 0.5rem;
+    }
+
+    .exp-bullets {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+
+    .exp-bullets li {
+      font-size: 13px;
+      color: var(--ink-500);
+      line-height: 1.55;
+      padding-left: 1rem;
+      position: relative;
+    }
+
+    .exp-bullets li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.55em;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--accent-mid);
+    }
+
+    .research-card {
+      padding: 1.5rem;
+    }
+
+    .research-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .research-meta {
+      font-size: 12.5px;
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 0.75rem;
+    }
+
+    .research-body {
+      font-size: 13.5px;
+      color: var(--ink-500);
+      line-height: 1.65;
+      margin-bottom: 0.75rem;
+    }
+
+    .metric-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 0.75rem;
+    }
+
+    .metric-pill {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      background: var(--accent-light);
+      border: 1px solid var(--accent-mid);
+      color: var(--accent);
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 1rem;
+    }
+
+    .skill-category {
+      padding: 1.2rem;
+    }
+
+    .skill-category h4 {
+      font-size: 13px;
+      font-family: "Inter", sans-serif;
+      font-weight: 600;
+      color: var(--ink-900);
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .skill-category h4 .material-symbols-outlined {
+      font-size: 16px;
+      color: var(--accent);
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .skill-tag {
+      font-size: 12px;
+      font-weight: 500;
+      padding: 0.22rem 0.6rem;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--line);
+      color: var(--ink-600, var(--ink-500));
+    }
+
+    .edu-grid {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .edu-card {
+      padding: 1.3rem 1.5rem;
+    }
+
+    .edu-card h3 {
+      font-size: 1rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .edu-meta {
+      font-size: 13px;
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+    }
+
+    .edu-detail {
+      font-size: 13px;
+      color: var(--ink-500);
+      margin-bottom: 0.5rem;
+    }
+
+    .course-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 0.5rem;
+    }
+
+    .course-tag {
+      font-size: 11.5px;
+      padding: 0.2rem 0.55rem;
+      border-radius: var(--radius-sm);
+      background: var(--bg-subtle);
+      border: 1px solid var(--line);
+      color: var(--ink-500);
+    }
+
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+
+    .cert-card {
+      padding: 1.1rem 1.3rem;
+      display: flex;
+      gap: 0.75rem;
+      align-items: flex-start;
+    }
+
+    .cert-card .material-symbols-outlined {
+      font-size: 20px;
+      color: var(--accent);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .cert-card-body h4 {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-900);
+      font-family: "Inter", sans-serif;
+    }
+
+    .cert-card-body p {
+      font-size: 12.5px;
+      color: var(--ink-500);
+      margin-top: 0.2rem;
+    }
+
+    .cert-card-body a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-decoration-color: var(--accent-mid);
+      text-underline-offset: 2px;
+    }
+
+    .cert-card-body a:hover {
+      color: var(--ink-900);
+    }
+
+    #contact {
+      background: var(--bg-subtle);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: start;
+    }
+
+    .contact-copy h2 {
+      margin-bottom: 0.75rem;
+    }
+
+    .contact-copy p {
+      font-size: 1rem;
+      color: var(--ink-500);
+      line-height: 1.75;
+      margin-bottom: 1.5rem;
+    }
+
+    .contact-ways {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .contact-way {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0.85rem 1rem;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      background: var(--bg-card);
+      color: var(--ink-700);
+      transition: all 0.18s;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .contact-way:hover {
+      border-color: var(--accent-mid);
+      background: var(--accent-light);
+      color: var(--accent);
+    }
+
+    .contact-way .material-symbols-outlined {
+      font-size: 18px;
+      color: var(--accent);
+    }
+
+    .contact-way-label {
+      font-size: 12px;
+      color: var(--ink-300);
+      display: block;
+      font-weight: 400;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 2rem 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-inner p {
+      font-size: 13px;
+      color: var(--ink-300);
+    }
+
+    .back-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 13px;
+      color: var(--accent);
+      font-weight: 500;
+      padding: 0.4rem 0.75rem;
+      border: 1px solid var(--accent-mid);
+      border-radius: 999px;
+      background: var(--accent-light);
+      cursor: pointer;
+      transition: all 0.18s;
+    }
+
+    .back-top:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .back-top .material-symbols-outlined {
+      font-size: 16px;
+    }
+
+    @media (max-width: 900px) {
+
+      .hero-grid,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-side {
+        flex-direction: row;
+        flex-wrap: wrap;
+        min-width: 0;
+      }
+
+      .profile-pic-container {
+        width: 100%;
+        margin-bottom: 1.5rem;
+      }
+
+      .stat-card {
+        flex: 1;
+        min-width: 130px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        position: absolute;
+        top: 64px;
+        left: 0;
+        right: 0;
+        background: rgba(250, 248, 245, 0.98);
+        border-bottom: 1px solid var(--line);
+        padding: 0.75rem 1rem;
+        gap: 0.2rem;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+
+      * {
+        transition: none !important;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<a class="skip-link" href="#main">Skip to main content</a>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-<nav>
-  <div class="container nav-inner">
-    <a class="nav-brand" href="#hero">Muhammad Kaleem Akhtar</a>
-    <button class="hamburger" id="hamburger" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">
-      <span class="material-symbols-outlined">menu</span>
-    </button>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#research">Research</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
-</nav>
-
-<main id="main">
-
-<section id="hero">
-  <div class="container">
-    <div class="hero-grid">
-      <div class="reveal">
-        <div class="hero-eyebrow">
-          <span class="status-dot"></span>
-          <span class="status-text">Open to internships and collaborations</span>
-        </div>
-        <h1>Software Developer &amp; Product Thinker</h1>
-        <p class="hero-sub">Computer Science student at FAST NUCES Islamabad building AI-integrated systems, Android apps, and full-stack web platforms. I care equally about why software gets built and how it gets shipped.</p>
-        <div class="hero-cta-row">
-          <a href="#projects" class="btn btn-primary">
-            <span class="material-symbols-outlined">grid_view</span>
-            View projects
-          </a>
-          <a href="Kaleem_Akhtar_CV.pdf" class="btn btn-outline" download>
-            <span class="material-symbols-outlined">download</span>
-            Download CV
-          </a>
-          <a href="#contact" class="btn btn-ghost">Get in touch</a>
-        </div>
-        <div class="hero-social">
-          <a href="https://github.com/AKA-5" target="_blank" rel="noopener" class="social-link">
-            <span class="material-symbols-outlined">code</span>
-            GitHub
-          </a>
-          <a href="https://www.linkedin.com/in/kaleemakhtar-pm" target="_blank" rel="noopener" class="social-link">
-            <span class="material-symbols-outlined">person</span>
-            LinkedIn
-          </a>
-          <a href="https://leetcode.com/u/kaleempk555" target="_blank" rel="noopener" class="social-link">
-            <span class="material-symbols-outlined">terminal</span>
-            LeetCode
-          </a>
-          <a href="https://www.hackerrank.com/profile/kaleempk555" target="_blank" rel="noopener" class="social-link">
-            <span class="material-symbols-outlined">star</span>
-            HackerRank
-          </a>
-          <a href="mailto:kaleempk555@gmail.com" class="social-link">
-            <span class="material-symbols-outlined">mail</span>
-            Email
-          </a>
-        </div>
-      </div>
-      <div class="hero-side reveal reveal-delay-1">
-        <div class="stat-card">
-          <span class="stat-num">10+</span>
-          <span class="stat-label">Projects shipped</span>
-        </div>
-        <div class="stat-card">
-          <span class="stat-num">2</span>
-          <span class="stat-label">Hackathon projects delivered</span>
-        </div>
-        <div class="stat-card">
-          <span class="stat-num">1</span>
-          <span class="stat-label">IEEE paper under review</span>
-        </div>
-        <div class="featured-badge">
-          <span class="material-symbols-outlined">verified</span>
-          <span class="featured-badge-text">Featured on Google Gen AI Academy APAC &mdash; Meet the Builders as a top APAC builder for QuickDine</span>
-        </div>
-        <div class="featured-badge">
-          <span class="material-symbols-outlined">trophy</span>
-          <span class="featured-badge-text">Top Trainee at Ai DataYard (1 of 12) &middot; Stanford Code in Place Section Leader</span>
-        </div>
-      </div>
+  <nav>
+    <div class="container nav-inner">
+      <a class="nav-brand" href="#hero">Muhammad Kaleem Akhtar</a>
+      <button class="hamburger" id="hamburger" aria-label="Open navigation" aria-expanded="false"
+        aria-controls="nav-links">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
     </div>
-  </div>
-</section>
+  </nav>
 
-<section id="about">
-  <div class="container">
-    <p class="section-label">Background</p>
-    <h2 class="section-title">About me</h2>
-    <div class="about-grid">
-      <div class="about-copy reveal">
-        <p>I am a third-year Computer Science student at FAST NUCES Islamabad (expected graduation August 2027) with a clear focus: building software that does something real. My work spans Android apps in Kotlin, full-stack React platforms, and AI-integrated pipelines using LLMs and multi-agent systems.</p>
-        <p>Alongside engineering, I have a genuine interest in product management &mdash; how decisions get made, how KPIs get designed, and how teams ship things that users actually need. I have explored that track through a Stanford teaching role, an EA product simulation, and leading marketing strategy for two university societies.</p>
-        <p>I am based in Wah Cantt, available to work onsite in Islamabad, and currently looking for internships in software engineering and AI product development.</p>
-        <div style="margin-top: 1.25rem;">
-          <a href="mailto:kaleempk555@gmail.com" class="btn btn-primary" style="margin-right: 0.5rem;">
-            <span class="material-symbols-outlined">mail</span>
-            Reach out
-          </a>
-          <a href="https://www.linkedin.com/in/kaleemakhtar-pm" target="_blank" rel="noopener" class="btn btn-ghost">
-            <span class="material-symbols-outlined">person</span>
-            LinkedIn
-          </a>
+  <main id="main">
+
+    <section id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="reveal">
+            <div class="hero-eyebrow">
+              <span class="status-dot"></span>
+              <span class="status-text">Open to internships and collaborations</span>
+            </div>
+            <h1>Software Developer &amp; Product Thinker</h1>
+            <p class="hero-sub">Computer Science student at FAST NUCES Islamabad building AI-integrated systems, Android
+              apps, and full-stack web platforms. I care equally about why software gets built and how it gets shipped.
+            </p>
+            <div class="hero-cta-row">
+              <a href="#projects" class="btn btn-primary">
+                <span class="material-symbols-outlined">grid_view</span>
+                View projects
+              </a>
+              <a href="Kaleem_Akhtar_CV.pdf" class="btn btn-outline" download>
+                <span class="material-symbols-outlined">download</span>
+                Download CV
+              </a>
+              <a href="#contact" class="btn btn-ghost">Get in touch</a>
+            </div>
+            <div class="hero-social">
+              <a href="https://github.com/AKA-5" target="_blank" rel="noopener" class="social-link">
+                <span class="material-symbols-outlined">code</span>
+                GitHub
+              </a>
+              <a href="https://www.linkedin.com/in/kaleemakhtar-pm" target="_blank" rel="noopener" class="social-link">
+                <span class="material-symbols-outlined">person</span>
+                LinkedIn
+              </a>
+              <a href="https://leetcode.com/u/kaleempk555" target="_blank" rel="noopener" class="social-link">
+                <span class="material-symbols-outlined">terminal</span>
+                LeetCode
+              </a>
+              <a href="https://www.hackerrank.com/profile/kaleempk555" target="_blank" rel="noopener"
+                class="social-link">
+                <span class="material-symbols-outlined">star</span>
+                HackerRank
+              </a>
+              <a href="mailto:kaleempk555@gmail.com" class="social-link">
+                <span class="material-symbols-outlined">mail</span>
+                Email
+              </a>
+            </div>
+          </div>
+          <div class="hero-side reveal reveal-delay-1">
+            <div class="profile-pic-container">
+              <img src="assets/headshot.png" alt="Muhammad Kaleem Akhtar" class="profile-pic">
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">10+</span>
+              <span class="stat-label">Projects shipped</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">2</span>
+              <span class="stat-label">Hackathon projects delivered</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">1</span>
+              <span class="stat-label">IEEE paper under review</span>
+            </div>
+            <div class="featured-badge">
+              <span class="material-symbols-outlined">verified</span>
+              <span class="featured-badge-text">Featured on Google Gen AI Academy APAC &mdash; Meet the Builders as a
+                top APAC builder for QuickDine</span>
+            </div>
+            <div class="featured-badge">
+              <span class="material-symbols-outlined">trophy</span>
+              <span class="featured-badge-text">Top Trainee at Ai DataYard (1 of 12) &middot; Stanford Code in Place
+                Section Leader</span>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="interests-grid reveal reveal-delay-1">
-        <div class="interest-card">
-          <span class="material-symbols-outlined">android</span>
-          <h4>Mobile development</h4>
-          <p>Kotlin, Jetpack Compose, Firebase-backed Android apps with production-level architecture</p>
-        </div>
-        <div class="interest-card">
-          <span class="material-symbols-outlined">smart_toy</span>
-          <h4>AI &amp; LLM systems</h4>
-          <p>Agentic pipelines, Gemini AI integration, multi-agent orchestration, and prompt engineering</p>
-        </div>
-        <div class="interest-card">
-          <span class="material-symbols-outlined">web</span>
-          <h4>Full-stack web</h4>
-          <p>React 18, Firebase, Tailwind CSS, REST APIs, Vercel deployments</p>
-        </div>
-        <div class="interest-card">
-          <span class="material-symbols-outlined">leaderboard</span>
-          <h4>Product management</h4>
-          <p>KPI design, product roadmaps, user research, stakeholder communication, agile</p>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <p class="section-label">Background</p>
+        <h2 class="section-title">About me</h2>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>I am a third-year Computer Science student at FAST NUCES Islamabad (expected graduation August 2027) with
+              a clear focus: building software that does something real. My work spans Android apps in Kotlin,
+              full-stack React platforms, and AI-integrated pipelines using LLMs and multi-agent systems.</p>
+            <p>Alongside engineering, I have a genuine interest in product management &mdash; how decisions get made,
+              how KPIs get designed, and how teams ship things that users actually need. I have explored that track
+              through a Stanford teaching role, an EA product simulation, and leading marketing strategy for two
+              university societies.</p>
+            <p>I am based in Wah Cantt, available to work onsite in Islamabad, and currently looking for internships in
+              software engineering and AI product development.</p>
+            <div style="margin-top: 1.25rem;">
+              <a href="mailto:kaleempk555@gmail.com" class="btn btn-primary" style="margin-right: 0.5rem;">
+                <span class="material-symbols-outlined">mail</span>
+                Reach out
+              </a>
+              <a href="https://www.linkedin.com/in/kaleemakhtar-pm" target="_blank" rel="noopener"
+                class="btn btn-ghost">
+                <span class="material-symbols-outlined">person</span>
+                LinkedIn
+              </a>
+            </div>
+          </div>
+          <div class="interests-grid reveal reveal-delay-1">
+            <div class="interest-card">
+              <span class="material-symbols-outlined">android</span>
+              <h4>Mobile development</h4>
+              <p>Kotlin, Jetpack Compose, Firebase-backed Android apps with production-level architecture</p>
+            </div>
+            <div class="interest-card">
+              <span class="material-symbols-outlined">smart_toy</span>
+              <h4>AI &amp; LLM systems</h4>
+              <p>Agentic pipelines, Gemini AI integration, multi-agent orchestration, and prompt engineering</p>
+            </div>
+            <div class="interest-card">
+              <span class="material-symbols-outlined">web</span>
+              <h4>Full-stack web</h4>
+              <p>React 18, Firebase, Tailwind CSS, REST APIs, Vercel deployments</p>
+            </div>
+            <div class="interest-card">
+              <span class="material-symbols-outlined">leaderboard</span>
+              <h4>Product management</h4>
+              <p>KPI design, product roadmaps, user research, stakeholder communication, agile</p>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<section id="projects">
-  <div class="container">
-    <p class="section-label">Work</p>
-    <h2 class="section-title">Projects</h2>
-    <p class="section-sub">Selected work across AI, Android, full-stack web, and product &mdash; each built and shipped end to end.</p>
-    <div class="filter-bar" role="group" aria-label="Project category filter">
-      <button class="filter-btn active" data-filter="all">All</button>
-      <button class="filter-btn" data-filter="ai">AI &amp; LLM</button>
-      <button class="filter-btn" data-filter="android">Android</button>
-      <button class="filter-btn" data-filter="web">Full-stack web</button>
-      <button class="filter-btn" data-filter="product">Product &amp; UX</button>
-      <button class="filter-btn" data-filter="systems">Systems</button>
-    </div>
-    <div class="projects-grid" id="projects-grid">
+    <section id="projects">
+      <div class="container">
+        <p class="section-label">Work</p>
+        <h2 class="section-title">Projects</h2>
+        <p class="section-sub">Selected work across AI, Android, full-stack web, and product &mdash; each built and
+          shipped end to end.</p>
+        <div class="filter-bar" role="group" aria-label="Project category filter">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="ai">AI &amp; LLM</button>
+          <button class="filter-btn" data-filter="android">Android</button>
+          <button class="filter-btn" data-filter="web">Full-stack web</button>
+          <button class="filter-btn" data-filter="product">Product &amp; UX</button>
+          <button class="filter-btn" data-filter="systems">Systems</button>
+        </div>
+        <div class="projects-grid" id="projects-grid">
 
-      <article class="card project-card reveal" data-stream="ai,android">
-        <div class="project-header">
-          <span class="project-title">AIDEN &mdash; Agentic Crisis Response Orchestrator</span>
-          <div class="project-links">
-            <a href="https://github.com/AKA-5/AIDEN" target="_blank" rel="noopener" class="project-link" aria-label="GitHub repository">
+          <article class="card project-card reveal" data-stream="ai,android">
+            <div class="project-header">
+              <span class="project-title">AIDEN &mdash; Agentic Crisis Response Orchestrator</span>
+              <div class="project-links">
+                <a href="https://github.com/AKA-5/AIDEN" target="_blank" rel="noopener" class="project-link"
+                  aria-label="GitHub repository">
+                  <span class="material-symbols-outlined">code</span>
+                </a>
+              </div>
+            </div>
+            <p class="project-context">Google Antigravity Hackathon 2026</p>
+            <span class="stream-badge stream-ai">AI / LLM</span>
+            <span class="stream-badge stream-android">Android</span>
+            <p class="project-desc">Three-agent Android app: Sentinel classifies disaster reports from English and Roman
+              Urdu input, Planner generates prioritized response checklists, Executor simulates outcomes. Integrates
+              Gemini AI for multi-lingual NLP with real-time map visualizations and JSON export. Includes full
+              architecture documentation.</p>
+            <div class="tag-row">
+              <span class="chip">Kotlin</span><span class="chip">Jetpack Compose</span><span class="chip">Gemini
+                AI</span><span class="chip">Firebase</span><span class="chip">Material 3</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal reveal-delay-1" data-stream="ai,web">
+            <div class="project-header">
+              <span class="project-title">QuickDine AI &mdash; Restaurant Pre-order Platform</span>
+              <div class="project-links">
+                <a href="https://github.com/AKA-5/QuickDine" target="_blank" rel="noopener" class="project-link"
+                  aria-label="GitHub repository">
+                  <span class="material-symbols-outlined">code</span>
+                </a>
+                <a href="https://quickdine-one.vercel.app" target="_blank" rel="noopener" class="project-link"
+                  aria-label="Live demo">
+                  <span class="material-symbols-outlined">open_in_new</span>
+                </a>
+              </div>
+            </div>
+            <p class="project-context">Google Gen AI Academy APAC &mdash; Featured APAC Builder</p>
+            <span class="stream-badge stream-ai">AI / LLM</span>
+            <span class="stream-badge stream-web">Web</span>
+            <p class="project-desc">Full-stack AI dine-in platform that injects user taste profiles into every Gemini
+              2.5 Flash query to personalize restaurant recommendations. Includes a real-time Kanban ops board for
+              kitchen managers, live order tracking via Firestore subscriptions, and a floating AI assistant. Live in
+              production.</p>
+            <div class="tag-row">
+              <span class="chip">React 18</span><span class="chip">Gemini 2.5 Flash</span><span class="chip">Firebase
+                v10</span><span class="chip">Tailwind CSS v4</span><span class="chip">Vitest</span><span
+                class="chip">Vercel</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-stream="ai,web">
+            <div class="project-header">
+              <span class="project-title">DreamTrip &mdash; AI Travel Companion</span>
+              <div class="project-links">
+                <a href="https://github.com/AKA-5/HackUPC-DreamTrip" target="_blank" rel="noopener" class="project-link"
+                  aria-label="GitHub repository">
+                  <span class="material-symbols-outlined">code</span>
+                </a>
+                <a href="https://devpost.com/software/dreamtrip" target="_blank" rel="noopener" class="project-link"
+                  aria-label="Devpost submission">
+                  <span class="material-symbols-outlined">open_in_new</span>
+                </a>
+              </div>
+            </div>
+            <p class="project-context">HackUPC 2026, Barcelona &mdash; Europe's largest in-person hackathon &mdash; Sole
+              frontend developer, 36 hours</p>
+            <span class="stream-badge stream-ai">AI / LLM</span>
+            <span class="stream-badge stream-web">Web</span>
+            <p class="project-desc">Built the complete React frontend for an AI travel app turning emotional prompts
+              into ranked city recommendations with ElevenLabs voice narration. Integrated with a FastAPI + Gemini
+              backend. Delivered as the only frontend engineer on a 4-person team assembled onsite under zero prior
+              familiarity.</p>
+            <div class="tag-row">
+              <span class="chip">React</span><span class="chip">Material UI</span><span class="chip">FastAPI</span><span
+                class="chip">Google Gemini</span><span class="chip">ElevenLabs</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal reveal-delay-1" data-stream="android">
+            <div class="project-header">
+              <span class="project-title">Socially &mdash; Android Social Networking App</span>
+              <div class="project-links">
+                <a href="https://github.com/AKA-5/Socially-Android-App-2.0" target="_blank" rel="noopener"
+                  class="project-link" aria-label="GitHub repository">
+                  <span class="material-symbols-outlined">code</span>
+                </a>
+              </div>
+            </div>
+            <p class="project-context">Full-featured Android production app</p>
+            <span class="stream-badge stream-android">Android</span>
+            <p class="project-desc">Feature-complete social app: posts, stories, likes, comments, real-time messaging,
+              and push notifications via Firebase Cloud Messaging. Pixel-perfect XML UI with RecyclerView and CardView.
+              REST APIs tested with Postman. Espresso UI test coverage on critical flows.</p>
+            <div class="tag-row">
+              <span class="chip">Kotlin</span><span class="chip">XML</span><span class="chip">Firebase</span><span
+                class="chip">SQLite</span><span class="chip">Espresso</span><span class="chip">Postman</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-stream="android">
+            <div class="project-header">
+              <span class="project-title">Connect &mdash; Event Discovery Android App</span>
+              <div class="project-links">
+                <a href="https://github.com/AKA-5/Connect-Android" target="_blank" rel="noopener" class="project-link"
+                  aria-label="GitHub repository">
+                  <span class="material-symbols-outlined">code</span>
+                </a>
+              </div>
+            </div>
+            <p class="project-context">Course project &mdash; Software for Mobile Devices</p>
+            <span class="stream-badge stream-android">Android</span>
+            <p class="project-desc">Android app connecting students with event organizers through event listings,
+              search, and registration. Offline-first SQLite architecture with Firebase cloud sync. Built with a
+              3-member team using GitHub for version control.</p>
+            <div class="tag-row">
+              <span class="chip">Kotlin</span><span class="chip">XML</span><span class="chip">SQLite</span><span
+                class="chip">Firebase</span><span class="chip">REST APIs</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal reveal-delay-1" data-stream="web">
+            <div class="project-header">
+              <span class="project-title">IntraMap &mdash; Indoor Navigation Platform</span>
+              <div class="project-links">
+                <a href="https://github.com/AKA-5/IntraMap" target="_blank" rel="noopener" class="project-link"
+                  aria-label="GitHub repository">
+                  <span class="material-symbols-outlined">code</span>
+                </a>
+                <a href="https://intra-map-six.vercel.app" target="_blank" rel="noopener" class="project-link"
+                  aria-label="Live demo">
+                  <span class="material-symbols-outlined">open_in_new</span>
+                </a>
+              </div>
+            </div>
+            <p class="project-context">Full-stack web app, live in production</p>
+            <span class="stream-badge stream-web">Web</span>
+            <p class="project-desc">Drag-and-drop canvas floor plan editor for building admins with multi-floor support
+              and cloud save via Cloudflare Workers + KV. Mobile-first visitor viewer with QR code sharing and offline
+              PWA support.</p>
+            <div class="tag-row">
+              <span class="chip">JavaScript</span><span class="chip">Fabric.js</span><span class="chip">Cloudflare
+                Workers</span><span class="chip">PWA</span><span class="chip">Vercel</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-stream="web">
+            <div class="project-header">
+              <span class="project-title">ClassroomSync Tasks &mdash; Chrome Extension</span>
+              <div class="project-links">
+                <a href="https://github.com/AKA-5/ClassroomSync-Task" target="_blank" rel="noopener"
+                  class="project-link" aria-label="GitHub repository">
+                  <span class="material-symbols-outlined">code</span>
+                </a>
+              </div>
+            </div>
+            <p class="project-context">Browser productivity tool</p>
+            <span class="stream-badge stream-web">Web</span>
+            <p class="project-desc">Chrome extension that converts Google Classroom announcements into Google Tasks with
+              extracted due dates and priority levels using regex-based NLP. Auto-sync on configurable intervals. Fully
+              local with no external servers, built with Manifest V3.</p>
+            <div class="tag-row">
+              <span class="chip">JavaScript ES Modules</span><span class="chip">Manifest V3</span><span
+                class="chip">Google Classroom API</span><span class="chip">Google Tasks API</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal reveal-delay-1" data-stream="web">
+            <div class="project-header">
+              <span class="project-title">CipherStack &mdash; Visual Encryption Builder</span>
+              <div class="project-links">
+                <a href="https://github.com/AKA-5/Vyrothon-Cipherstack" target="_blank" rel="noopener"
+                  class="project-link" aria-label="GitHub repository">
+                  <span class="material-symbols-outlined">code</span>
+                </a>
+                <a href="https://cipherstack-eight.vercel.app" target="_blank" rel="noopener" class="project-link"
+                  aria-label="Live demo">
+                  <span class="material-symbols-outlined">open_in_new</span>
+                </a>
+              </div>
+            </div>
+            <p class="project-context">VyroThon 2026 at NSTP by Vyro &mdash; built in 1.5 hours</p>
+            <span class="stream-badge stream-web">Web</span>
+            <p class="project-desc">Zero-dependency browser tool for chaining Caesar, XOR, and Vigenere ciphers into a
+              visual encryption pipeline with intermediate output display and guaranteed round-trip correctness.</p>
+            <div class="tag-row">
+              <span class="chip">Vanilla HTML5</span><span class="chip">CSS3 Grid</span><span class="chip">JavaScript
+                ES6+</span><span class="chip">Vercel</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-stream="product">
+            <div class="project-header">
+              <span class="project-title">LinkedIn Messaging Redesign &mdash; Product &amp; UX Case Study</span>
+              <div class="project-links">
+                <a href="https://www.canva.com/design/DAGvp-0SNio/40oTQJBINq1FWODQWV5CIg/view" target="_blank"
+                  rel="noopener" class="project-link" aria-label="View design">
+                  <span class="material-symbols-outlined">open_in_new</span>
+                </a>
+              </div>
+            </div>
+            <p class="project-context">Product &amp; UX design project</p>
+            <span class="stream-badge stream-product">Product</span>
+            <p class="project-desc">Redesigned LinkedIn's desktop messaging interface into a high-fidelity full-screen
+              layout focused on readability, accessibility, and multitasking. Applied user research and wireframing
+              principles throughout from problem definition to final mockup.</p>
+            <div class="tag-row">
+              <span class="chip">Figma</span><span class="chip">UX Research</span><span
+                class="chip">Wireframing</span><span class="chip">Canva</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal reveal-delay-1" data-stream="systems">
+            <div class="project-header">
+              <span class="project-title">GitLite &mdash; Version Control System</span>
+              <div class="project-links">
+                <a href="https://github.com/AKA-5/GitLite-Project" target="_blank" rel="noopener" class="project-link"
+                  aria-label="GitHub repository">
+                  <span class="material-symbols-outlined">code</span>
+                </a>
+              </div>
+            </div>
+            <p class="project-context">Data structures and systems project</p>
+            <span class="stream-badge stream-systems">Systems</span>
+            <p class="project-desc">Custom version control system in C++ implementing core Git functionality: branching
+              logic, commit history, and diff tracking. Built to apply data structures concepts to a real system design
+              problem.</p>
+            <div class="tag-row">
+              <span class="chip">C++</span><span class="chip">Data Structures</span><span class="chip">System
+                Design</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" style="background: var(--bg-subtle);">
+      <div class="container">
+        <p class="section-label">Career</p>
+        <h2 class="section-title">Experience &amp; leadership</h2>
+        <p class="section-sub">Roles across AI training programs, teaching, event management, and product simulations.
+        </p>
+        <div class="experience-list">
+
+          <article class="card exp-card reveal">
+            <div class="exp-icon"><span class="material-symbols-outlined">insights</span></div>
+            <div class="exp-body">
+              <div class="exp-title-row">
+                <a href="https://drive.google.com/file/d/1GJ-zs7Jtx4fbCjIhJ4pmOcVNu_Vad88W/view?usp=sharing"
+                  target="_blank" rel="noopener" class="exp-title"
+                  style="color: var(--ink-900); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 2px;">Career
+                  Launchpad Trainee &mdash; Ai DataYard</a>
+                <span class="exp-date">July 2025 &ndash; August 2025</span>
+              </div>
+              <p class="exp-org">Top Trainee out of 12 participants</p>
+              <ul class="exp-bullets">
+                <li>Recognized as Top Trainee in a 7-week program covering applied data analytics and product marketing
+                </li>
+                <li>Designed marketing content for the Applied Data Analytics Bootcamp; LinkedIn posts reached 13,972
+                  impressions</li>
+                <li>Delivered PakHandy as capstone project, gaining experience in product pitching under real business
+                  constraints</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card exp-card reveal reveal-delay-1">
+            <div class="exp-icon"><span class="material-symbols-outlined">school</span></div>
+            <div class="exp-body">
+              <div class="exp-title-row">
+                <a href="https://drive.google.com/file/d/1Fv7F30d7perEoWdnS7xW31xJGxpYmW4Q/view?usp=sharing"
+                  target="_blank" rel="noopener" class="exp-title"
+                  style="color: var(--ink-900); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 2px;">Section
+                  Leader &mdash; Stanford Code in Place</a>
+                <span class="exp-date">April 2025 &ndash; June 2025</span>
+              </div>
+              <p class="exp-org">Stanford University</p>
+              <ul class="exp-bullets">
+                <li>Selected globally to teach Python to 10-12 learners through weekly Zoom sessions</li>
+                <li>Designed visual, beginner-friendly presentations to simplify complex CS concepts</li>
+                <li>Gathered iterative feedback via Google Forms and collaborated with TAs to refine content delivery
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card exp-card reveal reveal-delay-1">
+            <div class="exp-icon"><span class="material-symbols-outlined">event</span></div>
+            <div class="exp-body">
+              <div class="exp-title-row">
+                <a href="https://drive.google.com/file/d/1g7MEZXYL87ctO6OR2YrTBH33kpdZJpQS/view?usp=sharing"
+                  target="_blank" rel="noopener" class="exp-title"
+                  style="color: var(--ink-900); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 2px;">Hosting
+                  &amp; Operations Member &mdash; FAST Software Engineering Society</a>
+                <span class="exp-date">August 2024 &ndash; 2025</span>
+              </div>
+              <p class="exp-org">FAST NUCES Islamabad</p>
+              <ul class="exp-bullets">
+                <li>Managed Welcome Party for 300+ attendees and a technical seminar on Cryptocurrency</li>
+                <li>Coordinated TEDxFAST (February 2026) and FAST-NUCES Job Fair (May 2026, 200+ companies, 400+ FYPs)
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card exp-card reveal">
+            <div class="exp-icon"><span class="material-symbols-outlined">sports_esports</span></div>
+            <div class="exp-body">
+              <div class="exp-title-row">
+                <a href="https://drive.google.com/file/d/15qJzmERWcAhuMS4aZ_MPyAASvsr3jlrB/view?usp=sharing"
+                  target="_blank" rel="noopener" class="exp-title"
+                  style="color: var(--ink-900); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 2px;">Product
+                  Management Intern (Simulation) &mdash; Electronic Arts</a>
+                <span class="exp-date">Forage &middot; July 2025</span>
+              </div>
+              <p class="exp-org">Virtual Experience Program</p>
+              <ul class="exp-bullets">
+                <li>Defined and justified KPIs to measure product strategy for an RPG mobile game</li>
+                <li>Delivered a data-driven product pitch presentation focused on product-market fit and retention</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card exp-card reveal reveal-delay-1">
+            <div class="exp-icon"><span class="material-symbols-outlined">train</span></div>
+            <div class="exp-body">
+              <div class="exp-title-row">
+                <a href="https://drive.google.com/file/d/1QGfeaB-wMIhkwIJzREdZb14F3HDez1Ms/view?usp=sharing"
+                  target="_blank" rel="noopener" class="exp-title"
+                  style="color: var(--ink-900); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 2px;">Project
+                  Management Intern (Simulation) &mdash; Siemens Mobility</a>
+                <span class="exp-date">Forage &middot; July 2025</span>
+              </div>
+              <p class="exp-org">Virtual Experience Program</p>
+              <ul class="exp-bullets">
+                <li>Developed strategic KPIs and dashboard reporting for a rail infrastructure project</li>
+                <li>Communicated progress and risks to stakeholders using Excel and data visualization tools</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="research">
+      <div class="container">
+        <p class="section-label">Academic</p>
+        <h2 class="section-title">Research</h2>
+        <div style="display: grid; gap: 1rem;">
+          <article class="card research-card reveal">
+            <h3>Early Detection of Unstable Aircraft Approaches Using GenAI and Autonomous Decision Agents</h3>
+            <p class="research-meta">IEEE Conference Paper &mdash; IRAI 2026 &middot; Transaction ID: IRAI26-000207
+              &middot; Under Peer Review</p>
+            <p class="research-body">Co-authored with Imaad Fazal and Muhammad Fatik Bin Imran. Applied generative AI
+              models and autonomous agent design to detect unstable flight approach patterns from ADS-B data,
+              contributing to aviation safety research with physics-informed AI augmentation.</p>
+            <div class="metric-pills">
+              <span class="metric-pill">GenAI augmentation</span>
+              <span class="metric-pill">Autonomous decision agents</span>
+              <span class="metric-pill">Aviation safety</span>
+              <span class="metric-pill">Under peer review</span>
+            </div>
+            <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;">
+              <a href="https://drive.google.com/file/d/1yKfHuZG-Lvxt-kwtywUopjS8S7vMSAQ9/view?usp=sharing"
+                target="_blank" rel="noopener" class="btn btn-outline" style="font-size: 13px; padding: 0.4rem 0.9rem;">
+                <span class="material-symbols-outlined">description</span>
+                View manuscript
+              </a>
+              <span style="font-size: 12.5px; color: var(--ink-300);">International Conference on Intelligent Robotics
+                and Autonomous Intelligence</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" style="background: var(--bg-subtle);">
+      <div class="container">
+        <p class="section-label">Stack</p>
+        <h2 class="section-title">Skills &amp; technologies</h2>
+        <div class="skills-grid">
+          <div class="card skill-category reveal">
+            <h4><span class="material-symbols-outlined">smart_toy</span>AI &amp; LLM</h4>
+            <div class="skill-tags">
+              <span class="skill-tag">Gemini AI (2.5 Flash)</span>
+              <span class="skill-tag">Agentic Pipelines</span>
+              <span class="skill-tag">Multi-agent Design</span>
+              <span class="skill-tag">Prompt Engineering</span>
+              <span class="skill-tag">Firebase Generative AI SDK</span>
+              <span class="skill-tag">REST API Integration</span>
+            </div>
+          </div>
+          <div class="card skill-category reveal reveal-delay-1">
+            <h4><span class="material-symbols-outlined">android</span>Mobile</h4>
+            <div class="skill-tags">
+              <span class="skill-tag">Kotlin</span>
+              <span class="skill-tag">Jetpack Compose</span>
+              <span class="skill-tag">XML Layouts</span>
+              <span class="skill-tag">RecyclerView</span>
+              <span class="skill-tag">Android Studio</span>
+              <span class="skill-tag">SQLite</span>
+              <span class="skill-tag">Firebase SDK</span>
+              <span class="skill-tag">Espresso</span>
+            </div>
+          </div>
+          <div class="card skill-category reveal">
+            <h4><span class="material-symbols-outlined">web</span>Frontend</h4>
+            <div class="skill-tags">
+              <span class="skill-tag">React 18</span>
+              <span class="skill-tag">JavaScript (ES6+)</span>
+              <span class="skill-tag">HTML5 / CSS3</span>
+              <span class="skill-tag">Tailwind CSS</span>
+              <span class="skill-tag">Material UI</span>
+              <span class="skill-tag">Fabric.js</span>
+              <span class="skill-tag">PWA</span>
+              <span class="skill-tag">Vite</span>
+            </div>
+          </div>
+          <div class="card skill-category reveal reveal-delay-1">
+            <h4><span class="material-symbols-outlined">cloud</span>Backend &amp; cloud</h4>
+            <div class="skill-tags">
+              <span class="skill-tag">Firebase (Firestore, Auth, RTDB)</span>
+              <span class="skill-tag">FastAPI</span>
+              <span class="skill-tag">Cloudflare Workers</span>
+              <span class="skill-tag">Cloudflare KV</span>
+              <span class="skill-tag">Vercel</span>
+            </div>
+          </div>
+          <div class="card skill-category reveal">
+            <h4><span class="material-symbols-outlined">terminal</span>Languages</h4>
+            <div class="skill-tags">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">Kotlin</span>
+              <span class="skill-tag">C++</span>
+              <span class="skill-tag">C</span>
+              <span class="skill-tag">x86 Assembly</span>
+            </div>
+          </div>
+          <div class="card skill-category reveal reveal-delay-1">
+            <h4><span class="material-symbols-outlined">database</span>Databases</h4>
+            <div class="skill-tags">
+              <span class="skill-tag">SQL / MySQL</span>
+              <span class="skill-tag">SQLite</span>
+              <span class="skill-tag">Firestore</span>
+              <span class="skill-tag">MS Access</span>
+            </div>
+          </div>
+          <div class="card skill-category reveal">
+            <h4><span class="material-symbols-outlined">build</span>Tools &amp; DevOps</h4>
+            <div class="skill-tags">
+              <span class="skill-tag">Git / GitHub</span>
+              <span class="skill-tag">Docker</span>
+              <span class="skill-tag">Postman</span>
+              <span class="skill-tag">Android Studio</span>
+              <span class="skill-tag">VS Code</span>
+            </div>
+          </div>
+          <div class="card skill-category reveal reveal-delay-1">
+            <h4><span class="material-symbols-outlined">leaderboard</span>Product &amp; design</h4>
+            <div class="skill-tags">
+              <span class="skill-tag">Agile</span>
+              <span class="skill-tag">KPI Design</span>
+              <span class="skill-tag">Product Roadmaps</span>
+              <span class="skill-tag">User Research</span>
+              <span class="skill-tag">Wireframing</span>
+              <span class="skill-tag">Figma</span>
+              <span class="skill-tag">Canva</span>
+              <span class="skill-tag">Jira</span>
+              <span class="skill-tag">Notion</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <p class="section-label">Academic background</p>
+        <h2 class="section-title">Education</h2>
+        <div class="edu-grid">
+          <article class="card edu-card reveal">
+            <h3>National University of Computer and Emerging Sciences (FAST NUCES) &mdash; Islamabad</h3>
+            <p class="edu-meta">BS Computer Science &middot; August 2023 &ndash; August 2027 (Expected)</p>
+            <p class="edu-detail">CGPA: 2.81 / 4.00 &mdash; upward trajectory across every semester (2.31 &rarr; 2.53
+              &rarr; 2.73 &rarr; 2.81). Currently enrolled in Artificial Intelligence and AI Lab.</p>
+            <div class="course-tags">
+              <span class="course-tag">Artificial Intelligence (ongoing)</span>
+              <span class="course-tag">Software for Mobile Devices (A+)</span>
+              <span class="course-tag">Operating Systems (B)</span>
+              <span class="course-tag">Database Systems (B-)</span>
+              <span class="course-tag">Data Structures</span>
+              <span class="course-tag">Design and Analysis of Algorithms</span>
+              <span class="course-tag">Computer Networks (B)</span>
+              <span class="course-tag">Fundamentals of Management (A)</span>
+              <span class="course-tag">Technical &amp; Business Writing (A)</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" style="background: var(--bg-subtle);">
+      <div class="container">
+        <p class="section-label">Credentials</p>
+        <h2 class="section-title">Certifications &amp; honors</h2>
+        <div class="cert-grid">
+          <article class="card cert-card reveal">
+            <span class="material-symbols-outlined">verified</span>
+            <div class="cert-card-body">
+              <h4>LinkedIn Learning: Product Management</h4>
+              <p><a href="https://drive.google.com/file/d/1HYX7ljVLiXrlHmxHWF6dLHeOdHmRfAVL/view?usp=sharing"
+                  target="_blank" rel="noopener">View certificate</a></p>
+            </div>
+          </article>
+          <article class="card cert-card reveal reveal-delay-1">
+            <span class="material-symbols-outlined">verified</span>
+            <div class="cert-card-body">
+              <h4>HackerRank SQL Certification</h4>
+              <p><a href="https://drive.google.com/file/d/1aJxbI1zmLbpHthZoOR3cXtUt9G6C5vhY/view?usp=sharing"
+                  target="_blank" rel="noopener">View certificate</a></p>
+            </div>
+          </article>
+          <article class="card cert-card reveal">
+            <span class="material-symbols-outlined">verified</span>
+            <div class="cert-card-body">
+              <h4>Google Soft Skills Program (PAFLA)</h4>
+              <p><a href="https://drive.google.com/file/d/1gkwEW-zmluM2Rm56cQWpIOZb0xVOAqP7/view?usp=sharing"
+                  target="_blank" rel="noopener">View certificate</a></p>
+            </div>
+          </article>
+          <article class="card cert-card reveal reveal-delay-1">
+            <span class="material-symbols-outlined">translate</span>
+            <div class="cert-card-body">
+              <h4>EF SET English Certificate &mdash; C2 Proficient</h4>
+              <p>Score: 73/100 &middot; Reading C2 (75) &middot; Listening C1 (70) &middot; <a
+                  href="https://cert.efset.org/yrwSEm" target="_blank" rel="noopener">View</a></p>
+            </div>
+          </article>
+          <article class="card cert-card reveal">
+            <span class="material-symbols-outlined">trophy</span>
+            <div class="cert-card-body">
+              <h4>Google Gen AI Academy APAC &mdash; Featured Builder</h4>
+              <p>QuickDine listed as a featured project among top APAC builders on the Meet the Builders campaign</p>
+            </div>
+          </article>
+          <article class="card cert-card reveal reveal-delay-1">
+            <span class="material-symbols-outlined">groups</span>
+            <div class="cert-card-body">
+              <h4>Community Seminars Leadership</h4>
+              <p>Led admission seminars for 400+ students as Team Co-Lead for Freshman Forward, achieving 90%+
+                satisfaction rate &mdash; supporting SDG 4 (Quality Education)</p>
+            </div>
+          </article>
+          <article class="card cert-card reveal">
+            <span class="material-symbols-outlined">science</span>
+            <div class="cert-card-body">
+              <h4>MIT Informatics Tournament M(IT)^2 Winter 2025</h4>
+              <p>Competed in algorithmic problem-solving using C++</p>
+            </div>
+          </article>
+          <article class="card cert-card reveal reveal-delay-1">
+            <span class="material-symbols-outlined">public</span>
+            <div class="cert-card-body">
+              <h4>Global B2B Conference &amp; Expo, Islamabad</h4>
+              <p>August 2024 &mdash; Front Desk Officer managing attendee registration for an international business
+                conference</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="reveal">
+            <p class="section-label">Contact</p>
+            <h2 class="section-title">Get in touch</h2>
+            <p style="font-size: 1rem; color: var(--ink-500); line-height: 1.75; margin-bottom: 1rem;">I am looking for
+              software engineering and AI internships starting mid-2026. If you are hiring, building something
+              interesting, or want to collaborate, I would be glad to hear from you.</p>
+            <p style="font-size: 0.95rem; color: var(--ink-300); margin-bottom: 2rem;">Based in Wah Cantt, available
+              onsite in Islamabad. Typically respond within 24 hours.</p>
+            <a href="mailto:kaleempk555@gmail.com" class="btn btn-primary">
+              <span class="material-symbols-outlined">mail</span>
+              Send an email
+            </a>
+          </div>
+          <div class="contact-ways reveal reveal-delay-1">
+            <a href="mailto:kaleempk555@gmail.com" class="contact-way">
+              <span class="material-symbols-outlined">mail</span>
+              <span>
+                kaleempk555@gmail.com
+                <span class="contact-way-label">Fastest way to reach me</span>
+              </span>
+            </a>
+            <a href="https://www.linkedin.com/in/kaleemakhtar-pm" target="_blank" rel="noopener" class="contact-way">
+              <span class="material-symbols-outlined">person</span>
+              <span>
+                linkedin.com/in/kaleemakhtar-pm
+                <span class="contact-way-label">Professional profile and network</span>
+              </span>
+            </a>
+            <a href="https://github.com/AKA-5" target="_blank" rel="noopener" class="contact-way">
               <span class="material-symbols-outlined">code</span>
+              <span>
+                github.com/AKA-5
+                <span class="contact-way-label">Code and project repositories</span>
+              </span>
+            </a>
+            <a href="https://leetcode.com/u/kaleempk555" target="_blank" rel="noopener" class="contact-way">
+              <span class="material-symbols-outlined">terminal</span>
+              <span>
+                LeetCode profile
+                <span class="contact-way-label">Competitive programming</span>
+              </span>
+            </a>
+            <a href="https://www.hackerrank.com/profile/kaleempk555" target="_blank" rel="noopener" class="contact-way">
+              <span class="material-symbols-outlined">star</span>
+              <span>
+                HackerRank profile
+                <span class="contact-way-label">Skill certifications and challenges</span>
+              </span>
+            </a>
+            <a href="https://medium.com/@kaleempk555/i-built-an-ai-powered-dine-in-app-to-fix-pakistans-restaurant-problem-here-s-how-f892387767e7"
+              target="_blank" rel="noopener" class="contact-way">
+              <span class="material-symbols-outlined">article</span>
+              <span>
+                Medium &mdash; QuickDine build story
+                <span class="contact-way-label">Featured on Google Gen AI Academy APAC</span>
+              </span>
             </a>
           </div>
         </div>
-        <p class="project-context">Google Antigravity Hackathon 2026</p>
-        <span class="stream-badge stream-ai">AI / LLM</span>
-        <span class="stream-badge stream-android">Android</span>
-        <p class="project-desc">Three-agent Android app: Sentinel classifies disaster reports from English and Roman Urdu input, Planner generates prioritized response checklists, Executor simulates outcomes. Integrates Gemini AI for multi-lingual NLP with real-time map visualizations and JSON export. Includes full architecture documentation.</p>
-        <div class="tag-row">
-          <span class="chip">Kotlin</span><span class="chip">Jetpack Compose</span><span class="chip">Gemini AI</span><span class="chip">Firebase</span><span class="chip">Material 3</span>
-        </div>
-      </article>
+      </div>
+    </section>
 
-      <article class="card project-card reveal reveal-delay-1" data-stream="ai,web">
-        <div class="project-header">
-          <span class="project-title">QuickDine AI &mdash; Restaurant Pre-order Platform</span>
-          <div class="project-links">
-            <a href="https://github.com/AKA-5/QuickDine" target="_blank" rel="noopener" class="project-link" aria-label="GitHub repository">
-              <span class="material-symbols-outlined">code</span>
-            </a>
-            <a href="https://quickdine-one.vercel.app" target="_blank" rel="noopener" class="project-link" aria-label="Live demo">
-              <span class="material-symbols-outlined">open_in_new</span>
-            </a>
-          </div>
-        </div>
-        <p class="project-context">Google Gen AI Academy APAC &mdash; Featured APAC Builder</p>
-        <span class="stream-badge stream-ai">AI / LLM</span>
-        <span class="stream-badge stream-web">Web</span>
-        <p class="project-desc">Full-stack AI dine-in platform that injects user taste profiles into every Gemini 2.5 Flash query to personalize restaurant recommendations. Includes a real-time Kanban ops board for kitchen managers, live order tracking via Firestore subscriptions, and a floating AI assistant. Live in production.</p>
-        <div class="tag-row">
-          <span class="chip">React 18</span><span class="chip">Gemini 2.5 Flash</span><span class="chip">Firebase v10</span><span class="chip">Tailwind CSS v4</span><span class="chip">Vitest</span><span class="chip">Vercel</span>
-        </div>
-      </article>
+  </main>
 
-      <article class="card project-card reveal" data-stream="ai,web">
-        <div class="project-header">
-          <span class="project-title">DreamTrip &mdash; AI Travel Companion</span>
-          <div class="project-links">
-            <a href="https://github.com/AKA-5/HackUPC-DreamTrip" target="_blank" rel="noopener" class="project-link" aria-label="GitHub repository">
-              <span class="material-symbols-outlined">code</span>
-            </a>
-            <a href="https://devpost.com/software/dreamtrip" target="_blank" rel="noopener" class="project-link" aria-label="Devpost submission">
-              <span class="material-symbols-outlined">open_in_new</span>
-            </a>
-          </div>
-        </div>
-        <p class="project-context">HackUPC 2026, Barcelona &mdash; Europe's largest in-person hackathon &mdash; Sole frontend developer, 36 hours</p>
-        <span class="stream-badge stream-ai">AI / LLM</span>
-        <span class="stream-badge stream-web">Web</span>
-        <p class="project-desc">Built the complete React frontend for an AI travel app turning emotional prompts into ranked city recommendations with ElevenLabs voice narration. Integrated with a FastAPI + Gemini backend. Delivered as the only frontend engineer on a 4-person team assembled onsite under zero prior familiarity.</p>
-        <div class="tag-row">
-          <span class="chip">React</span><span class="chip">Material UI</span><span class="chip">FastAPI</span><span class="chip">Google Gemini</span><span class="chip">ElevenLabs</span>
-        </div>
-      </article>
-
-      <article class="card project-card reveal reveal-delay-1" data-stream="android">
-        <div class="project-header">
-          <span class="project-title">Socially &mdash; Android Social Networking App</span>
-          <div class="project-links">
-            <a href="https://github.com/AKA-5/Socially-Android-App-2.0" target="_blank" rel="noopener" class="project-link" aria-label="GitHub repository">
-              <span class="material-symbols-outlined">code</span>
-            </a>
-          </div>
-        </div>
-        <p class="project-context">Full-featured Android production app</p>
-        <span class="stream-badge stream-android">Android</span>
-        <p class="project-desc">Feature-complete social app: posts, stories, likes, comments, real-time messaging, and push notifications via Firebase Cloud Messaging. Pixel-perfect XML UI with RecyclerView and CardView. REST APIs tested with Postman. Espresso UI test coverage on critical flows.</p>
-        <div class="tag-row">
-          <span class="chip">Kotlin</span><span class="chip">XML</span><span class="chip">Firebase</span><span class="chip">SQLite</span><span class="chip">Espresso</span><span class="chip">Postman</span>
-        </div>
-      </article>
-
-      <article class="card project-card reveal" data-stream="android">
-        <div class="project-header">
-          <span class="project-title">Connect &mdash; Event Discovery Android App</span>
-          <div class="project-links">
-            <a href="https://github.com/AKA-5/Connect-Android" target="_blank" rel="noopener" class="project-link" aria-label="GitHub repository">
-              <span class="material-symbols-outlined">code</span>
-            </a>
-          </div>
-        </div>
-        <p class="project-context">Course project &mdash; Software for Mobile Devices</p>
-        <span class="stream-badge stream-android">Android</span>
-        <p class="project-desc">Android app connecting students with event organizers through event listings, search, and registration. Offline-first SQLite architecture with Firebase cloud sync. Built with a 3-member team using GitHub for version control.</p>
-        <div class="tag-row">
-          <span class="chip">Kotlin</span><span class="chip">XML</span><span class="chip">SQLite</span><span class="chip">Firebase</span><span class="chip">REST APIs</span>
-        </div>
-      </article>
-
-      <article class="card project-card reveal reveal-delay-1" data-stream="web">
-        <div class="project-header">
-          <span class="project-title">IntraMap &mdash; Indoor Navigation Platform</span>
-          <div class="project-links">
-            <a href="https://github.com/AKA-5/IntraMap" target="_blank" rel="noopener" class="project-link" aria-label="GitHub repository">
-              <span class="material-symbols-outlined">code</span>
-            </a>
-            <a href="https://intra-map-six.vercel.app" target="_blank" rel="noopener" class="project-link" aria-label="Live demo">
-              <span class="material-symbols-outlined">open_in_new</span>
-            </a>
-          </div>
-        </div>
-        <p class="project-context">Full-stack web app, live in production</p>
-        <span class="stream-badge stream-web">Web</span>
-        <p class="project-desc">Drag-and-drop canvas floor plan editor for building admins with multi-floor support and cloud save via Cloudflare Workers + KV. Mobile-first visitor viewer with QR code sharing and offline PWA support.</p>
-        <div class="tag-row">
-          <span class="chip">JavaScript</span><span class="chip">Fabric.js</span><span class="chip">Cloudflare Workers</span><span class="chip">PWA</span><span class="chip">Vercel</span>
-        </div>
-      </article>
-
-      <article class="card project-card reveal" data-stream="web">
-        <div class="project-header">
-          <span class="project-title">ClassroomSync Tasks &mdash; Chrome Extension</span>
-          <div class="project-links">
-            <a href="https://github.com/AKA-5/ClassroomSync-Task" target="_blank" rel="noopener" class="project-link" aria-label="GitHub repository">
-              <span class="material-symbols-outlined">code</span>
-            </a>
-          </div>
-        </div>
-        <p class="project-context">Browser productivity tool</p>
-        <span class="stream-badge stream-web">Web</span>
-        <p class="project-desc">Chrome extension that converts Google Classroom announcements into Google Tasks with extracted due dates and priority levels using regex-based NLP. Auto-sync on configurable intervals. Fully local with no external servers, built with Manifest V3.</p>
-        <div class="tag-row">
-          <span class="chip">JavaScript ES Modules</span><span class="chip">Manifest V3</span><span class="chip">Google Classroom API</span><span class="chip">Google Tasks API</span>
-        </div>
-      </article>
-
-      <article class="card project-card reveal reveal-delay-1" data-stream="web">
-        <div class="project-header">
-          <span class="project-title">CipherStack &mdash; Visual Encryption Builder</span>
-          <div class="project-links">
-            <a href="https://github.com/AKA-5/Vyrothon-Cipherstack" target="_blank" rel="noopener" class="project-link" aria-label="GitHub repository">
-              <span class="material-symbols-outlined">code</span>
-            </a>
-            <a href="https://cipherstack-eight.vercel.app" target="_blank" rel="noopener" class="project-link" aria-label="Live demo">
-              <span class="material-symbols-outlined">open_in_new</span>
-            </a>
-          </div>
-        </div>
-        <p class="project-context">VyroThon 2026 at NSTP by Vyro &mdash; built in 1.5 hours</p>
-        <span class="stream-badge stream-web">Web</span>
-        <p class="project-desc">Zero-dependency browser tool for chaining Caesar, XOR, and Vigenere ciphers into a visual encryption pipeline with intermediate output display and guaranteed round-trip correctness.</p>
-        <div class="tag-row">
-          <span class="chip">Vanilla HTML5</span><span class="chip">CSS3 Grid</span><span class="chip">JavaScript ES6+</span><span class="chip">Vercel</span>
-        </div>
-      </article>
-
-      <article class="card project-card reveal" data-stream="product">
-        <div class="project-header">
-          <span class="project-title">LinkedIn Messaging Redesign &mdash; Product &amp; UX Case Study</span>
-          <div class="project-links">
-            <a href="https://www.canva.com/design/DAGvp-0SNio/40oTQJBINq1FWODQWV5CIg/view" target="_blank" rel="noopener" class="project-link" aria-label="View design">
-              <span class="material-symbols-outlined">open_in_new</span>
-            </a>
-          </div>
-        </div>
-        <p class="project-context">Product &amp; UX design project</p>
-        <span class="stream-badge stream-product">Product</span>
-        <p class="project-desc">Redesigned LinkedIn's desktop messaging interface into a high-fidelity full-screen layout focused on readability, accessibility, and multitasking. Applied user research and wireframing principles throughout from problem definition to final mockup.</p>
-        <div class="tag-row">
-          <span class="chip">Figma</span><span class="chip">UX Research</span><span class="chip">Wireframing</span><span class="chip">Canva</span>
-        </div>
-      </article>
-
-      <article class="card project-card reveal reveal-delay-1" data-stream="systems">
-        <div class="project-header">
-          <span class="project-title">GitLite &mdash; Version Control System</span>
-          <div class="project-links">
-            <a href="https://github.com/AKA-5/GitLite-Project" target="_blank" rel="noopener" class="project-link" aria-label="GitHub repository">
-              <span class="material-symbols-outlined">code</span>
-            </a>
-          </div>
-        </div>
-        <p class="project-context">Data structures and systems project</p>
-        <span class="stream-badge stream-systems">Systems</span>
-        <p class="project-desc">Custom version control system in C++ implementing core Git functionality: branching logic, commit history, and diff tracking. Built to apply data structures concepts to a real system design problem.</p>
-        <div class="tag-row">
-          <span class="chip">C++</span><span class="chip">Data Structures</span><span class="chip">System Design</span>
-        </div>
-      </article>
-
+  <footer>
+    <div class="container footer-inner">
+      <p>Muhammad Kaleem Akhtar &middot; Wah Cantt, Pakistan &middot; <a href="mailto:kaleempk555@gmail.com"
+          style="color: var(--accent);">kaleempk555@gmail.com</a></p>
+      <a href="#hero" class="back-top">
+        <span class="material-symbols-outlined">arrow_upward</span>
+        Back to top
+      </a>
     </div>
-  </div>
-</section>
+  </footer>
 
-<section id="experience" style="background: var(--bg-subtle);">
-  <div class="container">
-    <p class="section-label">Career</p>
-    <h2 class="section-title">Experience &amp; leadership</h2>
-    <p class="section-sub">Roles across AI training programs, teaching, event management, and product simulations.</p>
-    <div class="experience-list">
-
-      <article class="card exp-card reveal">
-        <div class="exp-icon"><span class="material-symbols-outlined">insights</span></div>
-        <div class="exp-body">
-          <div class="exp-title-row">
-            <a href="https://drive.google.com/file/d/1GJ-zs7Jtx4fbCjIhJ4pmOcVNu_Vad88W/view?usp=sharing" target="_blank" rel="noopener" class="exp-title" style="color: var(--ink-900); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 2px;">Career Launchpad Trainee &mdash; Ai DataYard</a>
-            <span class="exp-date">July 2025 &ndash; August 2025</span>
-          </div>
-          <p class="exp-org">Top Trainee out of 12 participants</p>
-          <ul class="exp-bullets">
-            <li>Recognized as Top Trainee in a 7-week program covering applied data analytics and product marketing</li>
-            <li>Designed marketing content for the Applied Data Analytics Bootcamp; LinkedIn posts reached 13,972 impressions</li>
-            <li>Delivered PakHandy as capstone project, gaining experience in product pitching under real business constraints</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="card exp-card reveal reveal-delay-1">
-        <div class="exp-icon"><span class="material-symbols-outlined">school</span></div>
-        <div class="exp-body">
-          <div class="exp-title-row">
-            <a href="https://drive.google.com/file/d/1Fv7F30d7perEoWdnS7xW31xJGxpYmW4Q/view?usp=sharing" target="_blank" rel="noopener" class="exp-title" style="color: var(--ink-900); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 2px;">Section Leader &mdash; Stanford Code in Place</a>
-            <span class="exp-date">April 2025 &ndash; June 2025</span>
-          </div>
-          <p class="exp-org">Stanford University</p>
-          <ul class="exp-bullets">
-            <li>Selected globally to teach Python to 10-12 learners through weekly Zoom sessions</li>
-            <li>Designed visual, beginner-friendly presentations to simplify complex CS concepts</li>
-            <li>Gathered iterative feedback via Google Forms and collaborated with TAs to refine content delivery</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="card exp-card reveal reveal-delay-1">
-        <div class="exp-icon"><span class="material-symbols-outlined">event</span></div>
-        <div class="exp-body">
-          <div class="exp-title-row">
-            <a href="https://drive.google.com/file/d/1g7MEZXYL87ctO6OR2YrTBH33kpdZJpQS/view?usp=sharing" target="_blank" rel="noopener" class="exp-title" style="color: var(--ink-900); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 2px;">Hosting &amp; Operations Member &mdash; FAST Software Engineering Society</a>
-            <span class="exp-date">August 2024 &ndash; 2025</span>
-          </div>
-          <p class="exp-org">FAST NUCES Islamabad</p>
-          <ul class="exp-bullets">
-            <li>Managed Welcome Party for 300+ attendees and a technical seminar on Cryptocurrency</li>
-            <li>Coordinated TEDxFAST (February 2026) and FAST-NUCES Job Fair (May 2026, 200+ companies, 400+ FYPs)</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="card exp-card reveal">
-        <div class="exp-icon"><span class="material-symbols-outlined">sports_esports</span></div>
-        <div class="exp-body">
-          <div class="exp-title-row">
-            <a href="https://drive.google.com/file/d/15qJzmERWcAhuMS4aZ_MPyAASvsr3jlrB/view?usp=sharing" target="_blank" rel="noopener" class="exp-title" style="color: var(--ink-900); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 2px;">Product Management Intern (Simulation) &mdash; Electronic Arts</a>
-            <span class="exp-date">Forage &middot; July 2025</span>
-          </div>
-          <p class="exp-org">Virtual Experience Program</p>
-          <ul class="exp-bullets">
-            <li>Defined and justified KPIs to measure product strategy for an RPG mobile game</li>
-            <li>Delivered a data-driven product pitch presentation focused on product-market fit and retention</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="card exp-card reveal reveal-delay-1">
-        <div class="exp-icon"><span class="material-symbols-outlined">train</span></div>
-        <div class="exp-body">
-          <div class="exp-title-row">
-            <a href="https://drive.google.com/file/d/1QGfeaB-wMIhkwIJzREdZb14F3HDez1Ms/view?usp=sharing" target="_blank" rel="noopener" class="exp-title" style="color: var(--ink-900); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 2px;">Project Management Intern (Simulation) &mdash; Siemens Mobility</a>
-            <span class="exp-date">Forage &middot; July 2025</span>
-          </div>
-          <p class="exp-org">Virtual Experience Program</p>
-          <ul class="exp-bullets">
-            <li>Developed strategic KPIs and dashboard reporting for a rail infrastructure project</li>
-            <li>Communicated progress and risks to stakeholders using Excel and data visualization tools</li>
-          </ul>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<section id="research">
-  <div class="container">
-    <p class="section-label">Academic</p>
-    <h2 class="section-title">Research</h2>
-    <div style="display: grid; gap: 1rem;">
-      <article class="card research-card reveal">
-        <h3>Early Detection of Unstable Aircraft Approaches Using GenAI and Autonomous Decision Agents</h3>
-        <p class="research-meta">IEEE Conference Paper &mdash; IRAI 2026 &middot; Transaction ID: IRAI26-000207 &middot; Under Peer Review</p>
-        <p class="research-body">Co-authored with Imaad Fazal and Muhammad Fatik Bin Imran. Applied generative AI models and autonomous agent design to detect unstable flight approach patterns from ADS-B data, contributing to aviation safety research with physics-informed AI augmentation.</p>
-        <div class="metric-pills">
-          <span class="metric-pill">GenAI augmentation</span>
-          <span class="metric-pill">Autonomous decision agents</span>
-          <span class="metric-pill">Aviation safety</span>
-          <span class="metric-pill">Under peer review</span>
-        </div>
-        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;">
-          <a href="https://drive.google.com/file/d/1yKfHuZG-Lvxt-kwtywUopjS8S7vMSAQ9/view?usp=sharing" target="_blank" rel="noopener" class="btn btn-outline" style="font-size: 13px; padding: 0.4rem 0.9rem;">
-            <span class="material-symbols-outlined">description</span>
-            View manuscript
-          </a>
-          <span style="font-size: 12.5px; color: var(--ink-300);">International Conference on Intelligent Robotics and Autonomous Intelligence</span>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="skills" style="background: var(--bg-subtle);">
-  <div class="container">
-    <p class="section-label">Stack</p>
-    <h2 class="section-title">Skills &amp; technologies</h2>
-    <div class="skills-grid">
-      <div class="card skill-category reveal">
-        <h4><span class="material-symbols-outlined">smart_toy</span>AI &amp; LLM</h4>
-        <div class="skill-tags">
-          <span class="skill-tag">Gemini AI (2.5 Flash)</span>
-          <span class="skill-tag">Agentic Pipelines</span>
-          <span class="skill-tag">Multi-agent Design</span>
-          <span class="skill-tag">Prompt Engineering</span>
-          <span class="skill-tag">Firebase Generative AI SDK</span>
-          <span class="skill-tag">REST API Integration</span>
-        </div>
-      </div>
-      <div class="card skill-category reveal reveal-delay-1">
-        <h4><span class="material-symbols-outlined">android</span>Mobile</h4>
-        <div class="skill-tags">
-          <span class="skill-tag">Kotlin</span>
-          <span class="skill-tag">Jetpack Compose</span>
-          <span class="skill-tag">XML Layouts</span>
-          <span class="skill-tag">RecyclerView</span>
-          <span class="skill-tag">Android Studio</span>
-          <span class="skill-tag">SQLite</span>
-          <span class="skill-tag">Firebase SDK</span>
-          <span class="skill-tag">Espresso</span>
-        </div>
-      </div>
-      <div class="card skill-category reveal">
-        <h4><span class="material-symbols-outlined">web</span>Frontend</h4>
-        <div class="skill-tags">
-          <span class="skill-tag">React 18</span>
-          <span class="skill-tag">JavaScript (ES6+)</span>
-          <span class="skill-tag">HTML5 / CSS3</span>
-          <span class="skill-tag">Tailwind CSS</span>
-          <span class="skill-tag">Material UI</span>
-          <span class="skill-tag">Fabric.js</span>
-          <span class="skill-tag">PWA</span>
-          <span class="skill-tag">Vite</span>
-        </div>
-      </div>
-      <div class="card skill-category reveal reveal-delay-1">
-        <h4><span class="material-symbols-outlined">cloud</span>Backend &amp; cloud</h4>
-        <div class="skill-tags">
-          <span class="skill-tag">Firebase (Firestore, Auth, RTDB)</span>
-          <span class="skill-tag">FastAPI</span>
-          <span class="skill-tag">Cloudflare Workers</span>
-          <span class="skill-tag">Cloudflare KV</span>
-          <span class="skill-tag">Vercel</span>
-        </div>
-      </div>
-      <div class="card skill-category reveal">
-        <h4><span class="material-symbols-outlined">terminal</span>Languages</h4>
-        <div class="skill-tags">
-          <span class="skill-tag">Python</span>
-          <span class="skill-tag">JavaScript</span>
-          <span class="skill-tag">Kotlin</span>
-          <span class="skill-tag">C++</span>
-          <span class="skill-tag">C</span>
-          <span class="skill-tag">x86 Assembly</span>
-        </div>
-      </div>
-      <div class="card skill-category reveal reveal-delay-1">
-        <h4><span class="material-symbols-outlined">database</span>Databases</h4>
-        <div class="skill-tags">
-          <span class="skill-tag">SQL / MySQL</span>
-          <span class="skill-tag">SQLite</span>
-          <span class="skill-tag">Firestore</span>
-          <span class="skill-tag">MS Access</span>
-        </div>
-      </div>
-      <div class="card skill-category reveal">
-        <h4><span class="material-symbols-outlined">build</span>Tools &amp; DevOps</h4>
-        <div class="skill-tags">
-          <span class="skill-tag">Git / GitHub</span>
-          <span class="skill-tag">Docker</span>
-          <span class="skill-tag">Postman</span>
-          <span class="skill-tag">Android Studio</span>
-          <span class="skill-tag">VS Code</span>
-        </div>
-      </div>
-      <div class="card skill-category reveal reveal-delay-1">
-        <h4><span class="material-symbols-outlined">leaderboard</span>Product &amp; design</h4>
-        <div class="skill-tags">
-          <span class="skill-tag">Agile</span>
-          <span class="skill-tag">KPI Design</span>
-          <span class="skill-tag">Product Roadmaps</span>
-          <span class="skill-tag">User Research</span>
-          <span class="skill-tag">Wireframing</span>
-          <span class="skill-tag">Figma</span>
-          <span class="skill-tag">Canva</span>
-          <span class="skill-tag">Jira</span>
-          <span class="skill-tag">Notion</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="education">
-  <div class="container">
-    <p class="section-label">Academic background</p>
-    <h2 class="section-title">Education</h2>
-    <div class="edu-grid">
-      <article class="card edu-card reveal">
-        <h3>National University of Computer and Emerging Sciences (FAST NUCES) &mdash; Islamabad</h3>
-        <p class="edu-meta">BS Computer Science &middot; August 2023 &ndash; August 2027 (Expected)</p>
-        <p class="edu-detail">CGPA: 2.81 / 4.00 &mdash; upward trajectory across every semester (2.31 &rarr; 2.53 &rarr; 2.73 &rarr; 2.81). Currently enrolled in Artificial Intelligence and AI Lab.</p>
-        <div class="course-tags">
-          <span class="course-tag">Artificial Intelligence (ongoing)</span>
-          <span class="course-tag">Software for Mobile Devices (A+)</span>
-          <span class="course-tag">Operating Systems (B)</span>
-          <span class="course-tag">Database Systems (B-)</span>
-          <span class="course-tag">Data Structures</span>
-          <span class="course-tag">Design and Analysis of Algorithms</span>
-          <span class="course-tag">Computer Networks (B)</span>
-          <span class="course-tag">Fundamentals of Management (A)</span>
-          <span class="course-tag">Technical &amp; Business Writing (A)</span>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="certifications" style="background: var(--bg-subtle);">
-  <div class="container">
-    <p class="section-label">Credentials</p>
-    <h2 class="section-title">Certifications &amp; honors</h2>
-    <div class="cert-grid">
-      <article class="card cert-card reveal">
-        <span class="material-symbols-outlined">verified</span>
-        <div class="cert-card-body">
-          <h4>LinkedIn Learning: Product Management</h4>
-          <p><a href="https://drive.google.com/file/d/1HYX7ljVLiXrlHmxHWF6dLHeOdHmRfAVL/view?usp=sharing" target="_blank" rel="noopener">View certificate</a></p>
-        </div>
-      </article>
-      <article class="card cert-card reveal reveal-delay-1">
-        <span class="material-symbols-outlined">verified</span>
-        <div class="cert-card-body">
-          <h4>HackerRank SQL Certification</h4>
-          <p><a href="https://drive.google.com/file/d/1aJxbI1zmLbpHthZoOR3cXtUt9G6C5vhY/view?usp=sharing" target="_blank" rel="noopener">View certificate</a></p>
-        </div>
-      </article>
-      <article class="card cert-card reveal">
-        <span class="material-symbols-outlined">verified</span>
-        <div class="cert-card-body">
-          <h4>Google Soft Skills Program (PAFLA)</h4>
-          <p><a href="https://drive.google.com/file/d/1gkwEW-zmluM2Rm56cQWpIOZb0xVOAqP7/view?usp=sharing" target="_blank" rel="noopener">View certificate</a></p>
-        </div>
-      </article>
-      <article class="card cert-card reveal reveal-delay-1">
-        <span class="material-symbols-outlined">translate</span>
-        <div class="cert-card-body">
-          <h4>EF SET English Certificate &mdash; C2 Proficient</h4>
-          <p>Score: 73/100 &middot; Reading C2 (75) &middot; Listening C1 (70) &middot; <a href="https://cert.efset.org/yrwSEm" target="_blank" rel="noopener">View</a></p>
-        </div>
-      </article>
-      <article class="card cert-card reveal">
-        <span class="material-symbols-outlined">trophy</span>
-        <div class="cert-card-body">
-          <h4>Google Gen AI Academy APAC &mdash; Featured Builder</h4>
-          <p>QuickDine listed as a featured project among top APAC builders on the Meet the Builders campaign</p>
-        </div>
-      </article>
-      <article class="card cert-card reveal reveal-delay-1">
-        <span class="material-symbols-outlined">groups</span>
-        <div class="cert-card-body">
-          <h4>Community Seminars Leadership</h4>
-          <p>Led admission seminars for 400+ students as Team Co-Lead for Freshman Forward, achieving 90%+ satisfaction rate &mdash; supporting SDG 4 (Quality Education)</p>
-        </div>
-      </article>
-      <article class="card cert-card reveal">
-        <span class="material-symbols-outlined">science</span>
-        <div class="cert-card-body">
-          <h4>MIT Informatics Tournament M(IT)^2 Winter 2025</h4>
-          <p>Competed in algorithmic problem-solving using C++</p>
-        </div>
-      </article>
-      <article class="card cert-card reveal reveal-delay-1">
-        <span class="material-symbols-outlined">public</span>
-        <div class="cert-card-body">
-          <h4>Global B2B Conference &amp; Expo, Islamabad</h4>
-          <p>August 2024 &mdash; Front Desk Officer managing attendee registration for an international business conference</p>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="contact">
-  <div class="container">
-    <div class="contact-grid">
-      <div class="reveal">
-        <p class="section-label">Contact</p>
-        <h2 class="section-title">Get in touch</h2>
-        <p style="font-size: 1rem; color: var(--ink-500); line-height: 1.75; margin-bottom: 1rem;">I am looking for software engineering and AI internships starting mid-2026. If you are hiring, building something interesting, or want to collaborate, I would be glad to hear from you.</p>
-        <p style="font-size: 0.95rem; color: var(--ink-300); margin-bottom: 2rem;">Based in Wah Cantt, available onsite in Islamabad. Typically respond within 24 hours.</p>
-        <a href="mailto:kaleempk555@gmail.com" class="btn btn-primary">
-          <span class="material-symbols-outlined">mail</span>
-          Send an email
-        </a>
-      </div>
-      <div class="contact-ways reveal reveal-delay-1">
-        <a href="mailto:kaleempk555@gmail.com" class="contact-way">
-          <span class="material-symbols-outlined">mail</span>
-          <span>
-            kaleempk555@gmail.com
-            <span class="contact-way-label">Fastest way to reach me</span>
-          </span>
-        </a>
-        <a href="https://www.linkedin.com/in/kaleemakhtar-pm" target="_blank" rel="noopener" class="contact-way">
-          <span class="material-symbols-outlined">person</span>
-          <span>
-            linkedin.com/in/kaleemakhtar-pm
-            <span class="contact-way-label">Professional profile and network</span>
-          </span>
-        </a>
-        <a href="https://github.com/AKA-5" target="_blank" rel="noopener" class="contact-way">
-          <span class="material-symbols-outlined">code</span>
-          <span>
-            github.com/AKA-5
-            <span class="contact-way-label">Code and project repositories</span>
-          </span>
-        </a>
-        <a href="https://leetcode.com/u/kaleempk555" target="_blank" rel="noopener" class="contact-way">
-          <span class="material-symbols-outlined">terminal</span>
-          <span>
-            LeetCode profile
-            <span class="contact-way-label">Competitive programming</span>
-          </span>
-        </a>
-        <a href="https://www.hackerrank.com/profile/kaleempk555" target="_blank" rel="noopener" class="contact-way">
-          <span class="material-symbols-outlined">star</span>
-          <span>
-            HackerRank profile
-            <span class="contact-way-label">Skill certifications and challenges</span>
-          </span>
-        </a>
-        <a href="https://medium.com/@kaleempk555/i-built-an-ai-powered-dine-in-app-to-fix-pakistans-restaurant-problem-here-s-how-f892387767e7" target="_blank" rel="noopener" class="contact-way">
-          <span class="material-symbols-outlined">article</span>
-          <span>
-            Medium &mdash; QuickDine build story
-            <span class="contact-way-label">Featured on Google Gen AI Academy APAC</span>
-          </span>
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<footer>
-  <div class="container footer-inner">
-    <p>Muhammad Kaleem Akhtar &middot; Wah Cantt, Pakistan &middot; <a href="mailto:kaleempk555@gmail.com" style="color: var(--accent);">kaleempk555@gmail.com</a></p>
-    <a href="#hero" class="back-top">
-      <span class="material-symbols-outlined">arrow_upward</span>
-      Back to top
-    </a>
-  </div>
-</footer>
-
-<script>
-const hamburger = document.getElementById("hamburger");
-const navLinks = document.getElementById("nav-links");
-hamburger.addEventListener("click", () => {
-  const open = navLinks.classList.toggle("open");
-  hamburger.setAttribute("aria-expanded", String(open));
-  hamburger.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
-});
-navLinks.querySelectorAll("a").forEach(a => {
-  a.addEventListener("click", () => {
-    navLinks.classList.remove("open");
-    hamburger.setAttribute("aria-expanded", "false");
-  });
-});
-document.addEventListener("keydown", e => {
-  if (e.key === "Escape") { navLinks.classList.remove("open"); hamburger.setAttribute("aria-expanded", "false"); }
-});
-
-const revealObs = new IntersectionObserver(entries => {
-  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("visible"); revealObs.unobserve(e.target); } });
-}, { threshold: 0.1, rootMargin: "0px 0px -40px 0px" });
-document.querySelectorAll(".reveal").forEach(el => revealObs.observe(el));
-
-const sections = document.querySelectorAll("section[id]");
-const navAnchors = document.querySelectorAll(".nav-links a");
-const navObs = new IntersectionObserver(entries => {
-  entries.forEach(e => {
-    if (!e.isIntersecting) return;
-    navAnchors.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + e.target.id));
-  });
-}, { threshold: 0.35, rootMargin: "-15% 0px -50% 0px" });
-sections.forEach(s => navObs.observe(s));
-
-const filterBtns = document.querySelectorAll(".filter-btn");
-const projectCards = document.querySelectorAll(".project-card");
-filterBtns.forEach(btn => {
-  btn.addEventListener("click", () => {
-    filterBtns.forEach(b => b.classList.remove("active"));
-    btn.classList.add("active");
-    const f = btn.dataset.filter;
-    projectCards.forEach(card => {
-      const streams = (card.dataset.stream || "").split(",");
-      card.hidden = !(f === "all" || streams.includes(f));
+  <script>
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("nav-links");
+    hamburger.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("open");
+      hamburger.setAttribute("aria-expanded", String(open));
+      hamburger.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
     });
-  });
-});
-</script>
+    navLinks.querySelectorAll("a").forEach(a => {
+      a.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        hamburger.setAttribute("aria-expanded", "false");
+      });
+    });
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") { navLinks.classList.remove("open"); hamburger.setAttribute("aria-expanded", "false"); }
+    });
+
+    const revealObs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("visible"); revealObs.unobserve(e.target); } });
+    }, { threshold: 0.1, rootMargin: "0px 0px -40px 0px" });
+    document.querySelectorAll(".reveal").forEach(el => revealObs.observe(el));
+
+    const sections = document.querySelectorAll("section[id]");
+    const navAnchors = document.querySelectorAll(".nav-links a");
+    const navObs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        navAnchors.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + e.target.id));
+      });
+    }, { threshold: 0.35, rootMargin: "-15% 0px -50% 0px" });
+    sections.forEach(s => navObs.observe(s));
+
+    const filterBtns = document.querySelectorAll(".filter-btn");
+    const projectCards = document.querySelectorAll(".project-card");
+    filterBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        filterBtns.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const f = btn.dataset.filter;
+        projectCards.forEach(card => {
+          const streams = (card.dataset.stream || "").split(",");
+          card.hidden = !(f === "all" || streams.includes(f));
+        });
+      });
+    });
+  </script>
 </body>
+
 </html>
