@@ -1080,6 +1080,45 @@
         transition: none !important;
       }
     }
+
+    /* Floating Back to Top Button */
+    .floating-back-top {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      box-shadow: var(--shadow-md);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.3s ease, transform 0.3s ease, background-color 0.18s;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      z-index: 999;
+    }
+
+    .floating-back-top.visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .floating-back-top:hover {
+      background: #7a5c33;
+      transform: translateY(-3px);
+      box-shadow: 0 6px 16px rgba(28, 26, 23, 0.15);
+    }
+
+    .floating-back-top .material-symbols-outlined {
+      font-size: 22px;
+    }
   </style>
 </head>
 
@@ -1148,7 +1187,8 @@
                 <span class="material-symbols-outlined">star</span>
                 HackerRank
               </a>
-              <a href="mailto:kaleempk555@gmail.com" class="social-link">
+              <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kaleempk555@gmail.com" target="_blank"
+                rel="noopener" class="social-link">
                 <span class="material-symbols-outlined">mail</span>
                 Email
               </a>
@@ -1201,7 +1241,8 @@
             <p>I am based in Wah Cantt, available to work onsite in Islamabad, and currently looking for internships in
               software engineering and AI product development.</p>
             <div style="margin-top: 1.25rem;">
-              <a href="mailto:kaleempk555@gmail.com" class="btn btn-primary" style="margin-right: 0.5rem;">
+              <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kaleempk555@gmail.com" target="_blank"
+                rel="noopener" class="btn btn-primary" style="margin-right: 0.5rem;">
                 <span class="material-symbols-outlined">mail</span>
                 Reach out
               </a>
@@ -1739,11 +1780,9 @@
         <div class="edu-grid">
           <article class="card edu-card reveal">
             <h3>National University of Computer and Emerging Sciences (FAST NUCES) &mdash; Islamabad</h3>
-            <p class="edu-meta">BS Computer Science &middot; August 2023 &ndash; August 2027 (Expected)</p>
-            <p class="edu-detail">CGPA: 2.81 / 4.00 &mdash; upward trajectory across every semester (2.31 &rarr; 2.53
-              &rarr; 2.73 &rarr; 2.81). Currently enrolled in Artificial Intelligence and AI Lab.</p>
+            <p class="edu-meta">BS Computer Science &middot; August 2023 &ndash; August 2027</p>
             <div class="course-tags">
-              <span class="course-tag">Artificial Intelligence (ongoing)</span>
+              <span class="course-tag">Artificial Intelligence</span>
               <span class="course-tag">Software for Mobile Devices (A+)</span>
               <span class="course-tag">Operating Systems (B)</span>
               <span class="course-tag">Database Systems (B-)</span>
@@ -1840,13 +1879,15 @@
               interesting, or want to collaborate, I would be glad to hear from you.</p>
             <p style="font-size: 0.95rem; color: var(--ink-300); margin-bottom: 2rem;">Based in Wah Cantt, available
               onsite in Islamabad. Typically respond within 24 hours.</p>
-            <a href="mailto:kaleempk555@gmail.com" class="btn btn-primary">
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kaleempk555@gmail.com" target="_blank" rel="noopener"
+              class="btn btn-primary">
               <span class="material-symbols-outlined">mail</span>
               Send an email
             </a>
           </div>
           <div class="contact-ways reveal reveal-delay-1">
-            <a href="mailto:kaleempk555@gmail.com" class="contact-way">
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kaleempk555@gmail.com" target="_blank" rel="noopener"
+              class="contact-way">
               <span class="material-symbols-outlined">mail</span>
               <span>
                 kaleempk555@gmail.com
@@ -1898,7 +1939,8 @@
 
   <footer>
     <div class="container footer-inner">
-      <p>Muhammad Kaleem Akhtar &middot; Wah Cantt, Pakistan &middot; <a href="mailto:kaleempk555@gmail.com"
+      <p>Muhammad Kaleem Akhtar &middot; Wah Cantt, Pakistan &middot; <a
+          href="https://mail.google.com/mail/?view=cm&fs=1&to=kaleempk555@gmail.com" target="_blank" rel="noopener"
           style="color: var(--accent);">kaleempk555@gmail.com</a></p>
       <a href="#hero" class="back-top">
         <span class="material-symbols-outlined">arrow_upward</span>
@@ -1906,6 +1948,10 @@
       </a>
     </div>
   </footer>
+
+  <button id="floating-back-top" class="floating-back-top" aria-label="Back to top">
+    <span class="material-symbols-outlined">arrow_upward</span>
+  </button>
 
   <script>
     const hamburger = document.getElementById("hamburger");
@@ -1932,13 +1978,46 @@
 
     const sections = document.querySelectorAll("section[id]");
     const navAnchors = document.querySelectorAll(".nav-links a");
-    const navObs = new IntersectionObserver(entries => {
-      entries.forEach(e => {
-        if (!e.isIntersecting) return;
-        navAnchors.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + e.target.id));
+    const floatingBackTop = document.getElementById("floating-back-top");
+
+    function handleScroll() {
+      // Toggle Floating Back to Top button visibility
+      if (window.scrollY > 200) {
+        floatingBackTop.classList.add("visible");
+      } else {
+        floatingBackTop.classList.remove("visible");
+      }
+
+      // Auto-highlight active navigation link
+      let currentSection = "";
+      sections.forEach(section => {
+        const top = section.offsetTop;
+        const id = section.getAttribute("id");
+        if (window.scrollY >= top - 220) {
+          if (document.querySelector(`.nav-links a[href="#${id}"]`)) {
+            currentSection = id;
+          } else if (id === "certifications") {
+            currentSection = "education";
+          }
+        }
       });
-    }, { threshold: 0.35, rootMargin: "-15% 0px -50% 0px" });
-    sections.forEach(s => navObs.observe(s));
+
+      // Special case: if scrolled to the very bottom, highlight the last section (Contact)
+      if ((window.innerHeight + window.scrollY) >= document.documentElement.scrollHeight - 50) {
+        currentSection = "contact";
+      }
+
+      navAnchors.forEach(a => {
+        a.classList.toggle("active", currentSection && a.getAttribute("href") === "#" + currentSection);
+      });
+    }
+
+    window.addEventListener("scroll", handleScroll);
+    window.addEventListener("load", handleScroll);
+
+    floatingBackTop.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
 
     const filterBtns = document.querySelectorAll(".filter-btn");
     const projectCards = document.querySelectorAll(".project-card");
